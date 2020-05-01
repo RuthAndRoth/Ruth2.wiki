@@ -1,4 +1,4 @@
-Fix weights at the hips so cross-legged sit works better
+* Fix weights at the hips so cross-legged sit works better
 * Change UV mapping at the toes to be more like the current Roth release?
 * Make a G-rated version (this is a request by several in OS communities) - flatten nipples and groin
 * Make a Bento head?
