@@ -1,5 +1,6 @@
 For priorities maybe use ** or *** on a line. Avoid the initial * as that indicates a bullet in markdown style.
 
+* Upgrade assets to Blender 2.8x
 * Fix weights at the hips so cross-legged sit works better
 * Change UV mapping at the toes to be more like the current Roth release?
 * Make a G-rated version (this is a request by several in OS communities) - flatten nipples and groin
