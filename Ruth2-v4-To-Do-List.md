@@ -7,6 +7,7 @@ For priorities maybe use ** or *** on a line. Avoid the initial * as that indica
 * Make a G-rated version (this is a request by several in OS communities) - flatten nipples and groin
 * Make a Bento head?
 * Make a version with Bento head connected to body, as well as separate head, hands, feet?
+* Check that flat feet underneath section have correct placement, and are same as already correct medium and high feet.
 
 **More Speculative Changes**
 
