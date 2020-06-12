@@ -9,6 +9,7 @@ For priorities maybe use ** or *** on a line. Avoid the initial * as that indica
 * Make a G-rated version (this is a request by several in OS communities) - flatten nipples and groin
 * Make a Bento head?
 * Make a version with Bento head connected to body, as well as separate head, hands, feet?
+* The current Ruth2 v3 flat, medium and high feet may be included in Ruth2 v4 (under discussion). The current feet are not orientated "x-forward". Can we reorientate the three fixed feet feet?
 
 **More Speculative Changes**
 
