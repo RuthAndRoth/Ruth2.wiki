@@ -10,4 +10,4 @@ I set the nail tip to a 4x4 white texture, 20% transparency.
 
 I may do another draft of these to fix a bit of artifact in the corners of the tips. But they're OK now, I think. 
 
-There's a box of the 4x4 textures out on my shelves. 
+There's a box of the 4x4 textures out on my shelves and they can be found in the Skins repository under Ada Radius.
