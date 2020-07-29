@@ -2,9 +2,9 @@ Texturing the nails inworld:
 
 The underlayer face should normally be set to match skin tones: either upper body skin texture if the skin designer used the background for the skin tone and didn't put a logo in the lower left corner, or a 4x4 white texture tinted to match the skin. If you want a shiny nail, the specular texture for this face can be either 4x4 white (for very shiny) or one of the high RGB gray textures, like 224 or 192 gray. Glossiness to 200 for more shine, as though she's wearing a clear nail polish. You can fiddle with Environment - for example setting it to 20, and a color such as a peachy pink for a little more subtlety to the highlight.  
 
-The upper layer face, the main area of the nail, can be set to a 4x4 white, tinted to whatever you want, with transparency to whatever you want. Or any texture, such as glitter or a pattern or decal. For a natural nail, maybe a slightly pinkish tint, and 50% transparency so the skin tone and shininess from the underlayer shows through. 
+The upper layer face, the main area of the nail, can be set to a 4x4 white, tinted to whatever you want, with transparency to whatever you want. Or any texture, such as glitter or a pattern or decal. For a natural nail, maybe a slightly pinkish tint, and 50% transparency so the skin tone and shininess from the underlayer shows through. For a painted opaque nail, then set the shininess to whatever you want on this face. 
 
-The nail tip could be colored to match the upper layer face, or kept white for a French tip manicure. 
+The nail tip could be colored to match the upper layer face, or kept white for a French tip manicure/pedicure. 
 
 There's a box of the 4x4 textures out on my shelves and they can be found in the Skins repository under Ada Radius.
 
