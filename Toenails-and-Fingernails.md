@@ -1,13 +1,17 @@
-Ada Radius notes 27-Jul-2020...
+Texturing the nails inworld:
 
-The way I constructed them:
+The underlayer face should normally be set to match skin tones: either upper body skin texture if the skin designer used the background for the skin tone and didn't put a logo in the lower left corner, or a 4x4 white texture tinted to match the skin. If you want a shiny nail, the specular texture for this face can be either 4x4 white (for very shiny) or one of the high RGB gray textures, like 224 or 192 gray. Glossiness to 200 for more shine, as though she's wearing a clear nail polish. You can fiddle with Environment - for example setting it to 20, and a color such as a peachy pink for a little more subtlety to the highlight.  
 
-The underlayer should be set to either an upper body skin texture or a 4x4 white texture tinted to match the skin. The specular texture either 4x4 white (for very shiny) or one of the high RGB gray textures, like 224 or 192 gray. I set the Glossiness to 200 for more shine, as though she's wearing a clear nail polish. You can fiddle with Environment - I set it to 20, and color, which I set to a peachy pink for a little more subtlety to the highlight.  
+The upper layer face, the main area of the nail, can be set to a 4x4 white, tinted to whatever you want, with transparency to whatever you want. Or any texture, such as glitter or a pattern or decal. For a natural nail, maybe a slightly pinkish tint, and 50% transparency so the skin tone and shininess from the underlayer shows through. 
 
-The upper layer should be set to a 4x4 white, tinted to whatever you want, with transparency to whatever you want. I used 50 for the example out on the sim. Then we get the illusion of somewhat transparent but the shininess shows through from the underlayer. If there's any alpha clipping, then a tiny bit of glow usually fixes it. For a painted nail, opaque and whatever color you want, or another texture for a glitter nail polish or whatever.
-
-I set the nail tip to a 4x4 white texture, 20% transparency. 
-
-I may do another draft of these to fix a bit of artifact in the corners of the tips. But they're OK now, I think. 
+The nail tip could be colored to match the upper layer face, or kept white for a French tip manicure. 
 
 There's a box of the 4x4 textures out on my shelves and they can be found in the Skins repository under Ada Radius.
+
+For fingernail and toenail designers:
+The UV maps are arranged as follows:
+The tops of the fingernail areas are in the same position, and approximately the same relative size for all the fingernails, stacked on top of each other in the UV map, so that textures (such as glitter) will map the same on each nail. Decals will map at the same size for each nail. There wasn't room to allow designers to make different textures for each nail and still have reasonable sized fingernail textures. 
+The undersides of the fingernails are in two areas: the skin matching areas are stacked in the lower left corner, so you can use an upper body skin texture to match skin tones, if the skin designer left that area as the background skin tone. The undersides of the fingernail tips are in the lower right corner - those will normally be textured to a shade of white.
+The nail tips, outside and inside, have a separate face than the main area of the fingernail, so you can use a white texture for it no matter what you have on the texture for the main area. 
+
+Ada Radius 2020-07-29
