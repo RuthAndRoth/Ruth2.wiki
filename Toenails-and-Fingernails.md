@@ -13,7 +13,7 @@ The underlayer (skin matching) face of the fingernails or toenails, in the textu
 The top layer, in the texture settings can be set to
      Texture the same white 4x4px texture
      Bake: BAKED_AUX2
-     Transparency 60% and Glow .01 (to keep the alphas from clipping) for a natural nail - the skin color from the underlayer will show through. For a painted nail, no transparency, whatever color or texture you want, and Shininess settings as in the previous paragraph. 
+     Transparency 80% and Glow .01 (to keep the alphas from clipping) for a natural nail - the skin color from the underlayer will show through. For a painted nail, no transparency, whatever color or texture you want, and Shininess settings as in the previous paragraph. 
 
 The nail tip, in the texture settings can be set to
      Texture (diffuse) the same white 4x4px texture
