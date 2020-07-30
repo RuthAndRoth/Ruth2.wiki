@@ -1,10 +1,25 @@
-Texturing the nails inworld:
+The fingernails and toenails can be set up for BoM as follows:
 
-The underlayer face should normally be set to match skin tones: either upper body skin texture if the skin designer used the skin tone as background and didn't put a logo in the lower left corner, or a 4x4 white texture tinted to match the skin. If you want a shiny nail, the specular texture for this face can be either 4x4 white (for very shiny) or one of the high RGB gray textures, like 224 or 192 gray. Glossiness to 200 for more shine, as though she's wearing a clear nail polish. You can fiddle with Environment - for example setting it to 20, and a color such as a peachy pink for a little more subtlety to the highlight.  
+Universal clothing layer with the usual textures for Head, Upper and Lower tattoos, that will be used for HEAD, UPPER and LOWER in the BoM settings for the mesh body. The fingernail textures in Aux1 Tattoo, where you can use the Upper skin texture (for both fingernails and toenails - I have it mapped to the lower left corner of the upper body skin texture), or any skin tone. Aux2 and Aux3 tat layers can both have 4x4px white textures. 
 
-The upper layer face, the main area of the nail, can be set to a 4x4 white, tinted to whatever you want, with transparency to whatever you want. Or any texture, such as glitter or a pattern or decal. For a natural nail, maybe a slightly pinkish tint, and 50% transparency so the skin tone and shininess from the underlayer shows through. For an opaque painted nail, then set the shininess to whatever you want on this face, using the specular settings as in the first paragraph. 
+I wasn't able to control the numbering of the faces on the nails.
+ 
+The underlayer (skin matching) face of the fingernails or toenails, in the texture settings, can be set to
+     Texture (diffuse) Alpha mode: Alpha masking.
+     Bake: BAKED_AUX_1
+     Shininess (specular) can use the same white 4x4px texture, Glossiness set to 200 (or less for less shine) and Environment 20, with whatever color you want for the highlight.  
+     
 
-The nail tip could be colored to match the upper layer face, or kept white for a French tip manicure/pedicure. 
+The top layer, in the texture settings can be set to
+     Texture the same white 4x4px texture
+     Bake: BAKED_AUX2
+     Transparency 60% and Glow .01 (to keep the alphas from clipping) for a natural nail - the skin color from the underlayer will show through. For a painted nail, no transparency, whatever color or texture you want, and Shininess settings as in the previous paragraph. 
+
+The nail tip, in the texture settings can be set to
+     Texture (diffuse) the same white 4x4px texture
+     Bake: BAKED_AUX3
+     Transparency can be 20% for a natural nail. For a painted nail you'll probably want no transparency and the above settings for Shininess. 
+     Color: leave white for a French manicure, same color as the top layer for a painted nail. 
 
 There's a box of 4x4 textures out on my shelves at the RuthAndRoth sim, and they can also be found in the Skins repository under Contrib > Ada Radius.
 
@@ -17,4 +32,4 @@ The center of these faces are x=.09, y=.1
 
 The undersides of the nail tips are stacked at x=.85, y=.1
 
-Ada Radius 2020-07-29
+Ada Radius 2020-07-30
