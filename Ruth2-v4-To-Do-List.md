@@ -1,7 +1,7 @@
 For priorities maybe use ** or *** on a line. Avoid the initial * as that indicates a bullet in markdown style.
 
 * Upgrade assets to Blender 2.8x. [Completed: Ada Radius July 2020]
-* Convert to BoM compatible (material assignments in Blender to create "Faces" inworld. [Completed: Ada Radius July 2020]
+* Convert to BoM compatible (material assignments in Blender to create "Faces" inworld). [Completed: Ada Radius July 2020]
 * *** Trim the mesh just a little in the underarm areas (front and back) and a bit in the bottom. These are areas that poke through when wearing Maitreya shaped clothing...which would give us a clothing eco system right away. @Duck Girl has created a “slim” Ruth2 mesh based on RC#3 which tries to include these mesh adjustments. [Completed: Ada Radius July 2020]
 * Fix weights at the hips so cross-legged sit works better. [Completed: Ada Radius July 2020]
 * Change UV mapping at the toes to be more like the current Roth release? [Completed: Ada Radius July 2020]
