@@ -1,20 +1,20 @@
-* Ruth2v4 (head, upper, hands, lower and (posable) flat feet)
-* Ruth2v4Body
-* Ruth2v4Business 
-* Ruth2v4BusinessHeadless 
-* Ruth2v4EyeBall_L 
-* Ruth2v4EyeBall_R 
-* Ruth2v4Eyelashes 
-* Ruth2v4FeetFlat  (these are the posable feet) 
-* Ruth2v4FeetFlatToenails 
-* Ruth2v4FeetHigh 
-* Ruth2v4FeetHighToenails 
-* Ruth2v4FeetMedium 
-* Ruth2v4MedToenails 
-* Ruth2v4FingernailsLong 
-* Ruth2v4FingernailsMed 
-* Ruth2v4FingernailsOval 
-* Ruth2v4FingernailsPointed 
-* Ruth2v4FingernailsShort 
-* Ruth2v4Hands 
-* Ruth2v4Headless 
+Suggested attachment points are listed.
+
+* Ruth2v4 (head, upper, hands, lower and (posable) flat feet) (avatar center)
+* Ruth2v4Body (avatar center)
+* Ruth2v4Business (avatar center)
+* Ruth2v4BusinessHeadless (avatar center)
+* Ruth2v4EyeBalls (right eyeball)
+* Ruth2v4Eyelashes (left eyeball)
+* Ruth2v4FeetFlat  (these are the posable feet) (right lower leg)
+* Ruth2v4FeetFlatToenails  (left lower leg)
+* Ruth2v4FeetHighToenails  (left lower leg)
+* Ruth2v4FeetMedium  (right lower leg)
+* Ruth2v4MedToenails  (left lower leg)
+* Ruth2v4FingernailsLong (left forearm)
+* Ruth2v4FingernailsMed (left forearm)
+* Ruth2v4FingernailsOval (left forearm)
+* Ruth2v4FingernailsPointed (left forearm)
+* Ruth2v4FingernailsShort (left forearm)
+* Ruth2v4Hands (right forearm)
+* Ruth2v4Headless (avatar center)
