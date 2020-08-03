@@ -1,10 +1,15 @@
 1. Gather the resources needed
 
-     * Collada (.dae) files from Ruth2/Mesh (currently from Ruth2/Contrib/Ada Radius)
+     * Collada (.dae) files from Ruth2/Mesh (currently from <https://github.com/RuthAndRoth/Ruth2/> Contrib/Ada Radius)
      * [[Ruth2 v4 Parts List]]
      * HUD Assembly resources from TBD
      * Textures to be used for skins, eyes, eyelashes, HUD skin (or the equivalent UUIDs if already available)
-     * Special low lag 4x4 blank texture used on some components (OSGrid UUID: 7aa8a1f6-b1d1-4395-a335-f4ac58c37381 Second Life UUID: TBD)
+
+     * Skin textures in <https://github.com/RuthAndRoth/Skins> Eloh Eliot and ???.
+     * Eyelashes textures in <https://github.com/RuthAndRoth/Skins> Outworldz.
+     * Special low lag 4x4 white texture used on some components in <https://github.com/RuthAndRoth/Skins> Ada Radius/4x4 Skins for Avatar Body
+       (OSGrid UUID: 7aa8a1f6-b1d1-4395-a335-f4ac58c37381)
+       (Second Life UUID: TBD)
 
 2. Upload each mesh with the following settings in the mesh uploader:
      * For Second Life you must use a viewer with Havok. For OpenSimulator Havok is not available due to licensing constraints.
@@ -12,18 +17,36 @@
      * On the Physics tab, select "Lowest" for Physics.
      * On the Upload options tab, tick "Include skin weight". Leave the other options such as "Include joint positions" and leave Z offset at zero. 
      * Hit "Calculate Weights and fee" and when that finishes "Upload".
-     * Make sure the uploaded mesh name is appropriate. It usually is set to a name for the part from Blender.  But for example the two eyes when uploaded may be named for one eye. Just rename it appropriately. Also immediately use the object description to set its upload date using the format yyyy.mm.dd (e.g. 2020-08-03 for 3rd August 2020) to be non-ambiguous internationally.
+     * Make sure the object name of the uploaded mesh name is appropriate. It usually is set by default in the mesh uploader to the name for the part that is used in Blender. But, for example, the two eyes when uploaded may be named for one eye. Just rename the uploaded object appropriately. Also immediately use the object description to set its upload date using the format yyyy.mm.dd (e.g. 2020-08-03 for 3rd August 2020) to be non-ambiguous internationally.
 
 3. Prepare a small prim cube to be used as the "root prim" for each mesh by making a cube of size 0.01m x 0.01m x0.01m. Texture it with the 4x4 blank texture. Set it to 100% transparency. Note: this may be easier after assembly of each part unless you have show transparency on. 
 
-4. Rez each mesh piece in world. Rez a copy of the root prim and link the mesh piece (select first) to the root prim (select last). CHECK THIS.... Move the root prim so it will not be outside the mesh avatar when the piece is worn. Its position is not critical as the main mesh piece automatically is located correctly relative to the avatar. To ???? or 0,0,0 wrt to mesh? Name the linked item with the piece name and set its description to the preparation date using the datwe format yyyy.mm.dd. Note having a separate root prim allows for its name to be anything, or renamed by a user without interfering with the underlying mesh piece name which is used by scripting. 
+4. Rez each mesh piece in world. Rez a copy of the root prim and link the mesh piece (select first) to the root prim (select last). CHECK THIS.... Move the root prim so it will not be outside the mesh avatar when the piece is worn. Its position is not critical as the main mesh piece automatically is located correctly relative to the avatar. To ???? or 0,0,0 wrt to mesh? Name the linked item with the piece name and set its description to the preparation date using the date format yyyy.mm.dd. Note having a separate root prim allows for its name to be anything, or renamed by a user without interfering with the underlying mesh piece name which is used by scripting. 
 
 5. Attach each prepared mesh piece to an avatar by explicitly selecting a suitable attachment point. This point need not be unique but its best to spread the pieces round suitable attachment points rather than attach them all to some single default point ("left hand" will be used if you don't specify an attachment point).
 
-6. Texture the faces of each mesh piece appropriately - usually by selecting the appropriate bakes texture (head, upper, lower, eyes), or applying a suitable textures - such as to the eyelashes). Note that if you find it difficult to select a worn mesh item or any face of it, you can edit the mesh piece by looking at the "Worn" items tab in Inventory and selecting "Edit" on the item, and then using the "Select Face" option with hte small arrows underneath that to move between the faces. Make sure to avoid the "Root Prim" which should be left with the 4x4 blank texture and set 100% transparent.
+6. Texture the faces of each mesh piece appropriately - usually by selecting the appropriate Bakes on mesh (bakes) texture (head, upper, lower, eyes), or applying a suitable texture for the part (such as to the eyelashes). Note that if you find it difficult to select a worn mesh item or any face of it, you can edit the mesh piece by looking at the "Worn" items tab in Inventory and selecting "Edit" on the item, and then using the "Select Face" option with the small arrows underneath that to move between the faces. Make sure to avoid the "Root Prim" which should be left with the 4x4 blank texture and set 100% transparent.
 
 7. Detach each worn mesh piece from the avatar to ensure the settings are all saved.
 
+8. To create a complete avatar select those mesh parts wanted. Others can be considered as Extras or options.
 
+## Toenails and Fingernails
+
+The fingernails and toenails are structured with three faces to provide a range of customisation opportunities. The main top surface, a top surface nail edge and an underside. 
+
+One suggestion from Ai Austin for setup is as follows:
+
+     * nail top surface main part: 4x4 white; color: 255,255,255; transparency 80%; glow 0.01; bumpiness None; shininess Use texture; Glossiness 200; Environment 20; Color 255,255,255.
+     * nail top surface front edge: 4x4 white; color: 232,227,222; transparency 30%; glow 0.01; bumpiness None; shininess Use texture; Glossiness 200; Environment 20, Color 255,255,255.
+     * nail underside: 4x4 white; color: (appropriate skin tone e.g. 145,105,85); transparency 0%; glow 0; bumpiness None; shininess Use texture; Glossiness 200; Environment 20; Color 255,255,255.
+
+Glossiness can be reduced for less shine. For a painted nail, change the nail top textures to no transparency, whatever colour or texture you want, and Shininess settings as above.
+
+For the fashionistas you may wish to try using Bakes on Mesh (BoM) skin textures for the underside of each nail, and apply textures to the nails via the "Universal Wearable" using AUX bakes channels. The undersides of the fingernails and toenails, the area normally matched to skin tone, are set to the lower left corner of the texture, so you can use, for example, an upper body skin texture to match skin tones if that part is a reasonable close skin tone match and does not contain creator logos or other decoration. See this advice from Ada Radius at [[Toenails and Fingernails]].
+
+## HUD
+
+Serie Sumei will provide instructions on how to collect the resources needed and instructions to assemble the Ruth2 v4 HUD.
 
 
