@@ -16,6 +16,7 @@
      * Allow the LOD settings to be the defaults. Note that custom settings for the the LODs for each mesh may be available from experiments by Serie Sumei to reduce the in world avatar complexity.
      * On the Physics tab, select "Lowest" for Physics.
      * On the Upload options tab, tick "Include skin weight". Leave the other options such as "Include joint positions" and leave Z offset at zero. 
+     * Do NOT use generate Normals, Analyze or any of the other mesh uploader tools.
      * Hit "Calculate Weights and fee" and when that finishes "Upload".
      * Make sure the object name of the uploaded mesh name is appropriate. It usually is set by default in the mesh uploader to the name for the part that is used in Blender. But, for example, the two eyes when uploaded may be named for one eye. Just rename the uploaded object appropriately. Also immediately use the object description to set its upload date using the format yyyy.mm.dd (e.g. 2020-08-03 for 3rd August 2020) to be non-ambiguous internationally.
 
