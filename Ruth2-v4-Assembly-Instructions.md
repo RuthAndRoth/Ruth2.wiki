@@ -40,7 +40,9 @@ One suggestion from Ai Austin for setup is as follows:
 
      * nail top surface main part: 4x4 white; color: 255,255,255; transparency 80%; glow 0.01; bumpiness None; shininess Use texture; Glossiness 200; Environment 20; Color 255,255,255.
      * nail top surface front edge: 4x4 white; color: 232,227,222; transparency 30%; glow 0.01; bumpiness None; shininess Use texture; Glossiness 200; Environment 20, Color 255,255,255.
-     * nail underside: 4x4 white; color: (appropriate skin tone e.g. 145,105,85); transparency 0%; glow 0; bumpiness None; shininess Use texture; Glossiness 200; Environment 20; Color 255,255,255.
+     * nail underside: 4x4 white; color: (appropriate skin tone e.g. 197,140,133); transparency 0%; glow 0.00; bumpiness None; shininess Use texture; Glossiness 200; Environment 20; Color 255,255,255.
+
+Skin Color Palette RGB Suggestions: e.g., <https://colorswall.com/palette/2513/.
 
 Glossiness can be reduced for less shine. For a painted nail, change the nail top textures to no transparency, whatever colour or texture you want, and Shininess settings as above.
 
