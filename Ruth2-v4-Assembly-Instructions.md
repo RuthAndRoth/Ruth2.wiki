@@ -1,7 +1,6 @@
 1. Gather the resources needed
 
      * Collada (.dae) files from Ruth2/Mesh (currently from <https://github.com/RuthAndRoth/Ruth2/> Contrib/Ada Radius)
-     * Optionally get a low resolution Physics model (Collada .dae) to use for mesh uploads from <https://github.com/RuthAndRoth/Reference/> in Mesh/Physics Models.
      * [[Ruth2 v4 Parts List]]
      * HUD Assembly resources from _TBD_
      * Textures to be used for skins, eyes, eyelashes, HUD skin (or the equivalent UUIDs if already available)
