@@ -9,7 +9,7 @@
      * Eyelashes textures in <https://github.com/RuthAndRoth/Skins> Outworldz.
      * Special low lag 4x4 white texture used on some components in <https://github.com/RuthAndRoth/Skins> Ada Radius/4x4 Skins for Avatar Body
        (OSGrid UUID: 7aa8a1f6-b1d1-4395-a335-f4ac58c37381)
-       (Second Life UUID: TBD)
+       (Second Life UUID: fe95e9e7-88bc-6789-af93-cd52a3f99040)
 
 2. Upload each mesh with the following settings in the mesh uploader:
      * For Second Life you must use a viewer with Havok. For OpenSimulator Havok is not available due to licensing constraints.
