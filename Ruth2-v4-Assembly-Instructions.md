@@ -13,8 +13,8 @@
 
 2. Upload each mesh with the following settings in the mesh uploader:
      * For Second Life you must use a viewer with Havok. For OpenSimulator Havok is not available due to licensing constraints.
-     * Allow the LOD settings to be the defaults. Note that custom settings for the the LODs for each mesh may be available from experiments by Serie Sumei to reduce the in world avatar complexity.
-     * On the Physics tab, select "Lowest" for Physics.
+     * You can allow the LOD settings to be the defaults, but lower complexity meshes can be obtained by using custom LOD settings, see "Mesh Uploader LOD Recommendations" section below.
+     * On the Physics tab, select "Lowest" for Physics. Experiments using a TriPlane or Cube .dae mesh model for Physics indicate this does not reduce avatar complexity.
      * On the Upload options tab, tick "Include skin weight". Leave the other options such as "Include joint positions" and leave Z offset at zero. 
      * Do NOT use generate Normals, Analyze or any of the other mesh uploader tools.
      * Hit "Calculate Weights and fee" and when that finishes "Upload".
@@ -47,6 +47,17 @@ Skin Color Palette RGB Suggestions: e.g., <https://colorswall.com/palette/2513/>
 Glossiness can be reduced for less shine. For a painted nail, change the nail top textures to no transparency, whatever colour or texture you want, and Shininess settings as above.
 
 For the fashionistas you may wish to try using Bakes on Mesh (BoM) skin textures for the underside of each nail, and apply textures to the nails via the "Universal Wearable" using AUX bakes channels. The undersides of the fingernails and toenails, the area normally matched to skin tone, are set to the lower left corner of the texture, so you can use, for example, an upper body skin texture to match skin tones if that part is a reasonable close skin tone match and does not contain creator logos or other decoration. See this advice from Ada Radius at [[Toenails and Fingernails]].
+
+## Mesh Uploader LOD Recommendations
+
+These are Roth2 v2 recommended settings from Seroe Sumei as a guide...
+Roth2 v2 Body - High Default (approx. 19,068), Medium 50% of default (approx. 9,534), Low 5, Lowest 5.
+Roth2 v2 Feet - High Default (approx. 4,908), Medium 50% of default (approx. 2453), Low 2, Lowest 2.
+Full (Body+Feet+Hands+Head) - High Default (approx. 33,538), Medium 50% of default (approx. 16,769), Low 9, Lowest 9.
+Roth2 v2 Hands - High Default (approx. 6,488), Medium 50% of default (approx. 3,244), Low 2, Lowest 2.
+Roth2 v2 Head - High Default (approx. 3,534), Medium 50% of default (approx. 1,766), Low 8, Lowest 8.
+Roth2 v2 Body (Body+Feet+Hands) - High Default (approx. 20,048), Medium 50% of default (approx. 15,023), Low 7, Lowest 7.
+Roth2 v2 HeadVNeck (Head+Vneck) - High Default (approx. 3,744), Medium 50% of default (approx. 1,872), Low 5, Lowest 5.
 
 ## HUD
 
