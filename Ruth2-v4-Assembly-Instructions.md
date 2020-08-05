@@ -50,7 +50,8 @@ For the fashionistas you may wish to try using Bakes on Mesh (BoM) skin textures
 
 ## Mesh Uploader LOD Recommendations
 
-These are Roth2 v2 recommended settings from Seroe Sumei as a guide...
+These are Roth2 v2 recommended settings from Serie Sumei as a guide...
+
      * Roth2 v2 Body - High Default (approx. 19,068), Medium 50% of default (approx. 9,534), Low 5, Lowest 5.
      * Roth2 v2 Feet - High Default (approx. 4,908), Medium 50% of default (approx. 2453), Low 2, Lowest 2.
      * Roth2 v2 Full (Body+Feet+Hands+Head) - High Default (approx. 33,538), Medium 50% of default (approx. 16,769), Low 9, Lowest 9.
