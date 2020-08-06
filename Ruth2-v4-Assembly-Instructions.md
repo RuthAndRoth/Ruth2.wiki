@@ -6,7 +6,7 @@
      * Textures to be used for skins, eyes, eyelashes, HUD skin (or the equivalent UUIDs if already available)
      * Skin textures in <https://github.com/RuthAndRoth/Skins> Eloh Eliot and Linda Kellie.
      * Eyelashes textures in <https://github.com/RuthAndRoth/Skins> Outworldz.
-     * Special low lag 4x4 white texture used on some components in <https://github.com/RuthAndRoth/Skins> Ada Radius/4x4 Skins for Avatar Body
+     * Special low lag 4x4white texture used on some components in <https://github.com/RuthAndRoth/Skins> Ada Radius/4x4 Skins for Avatar Body
        (OSGrid UUID: 7aa8a1f6-b1d1-4395-a335-f4ac58c37381)
        (Second Life UUID: fe95e9e7-88bc-6789-af93-cd52a3f99040)
 
@@ -19,17 +19,19 @@
      * Hit "Calculate Weights and fee" and when that finishes "Upload".
      * Make sure the object name of the uploaded mesh name is appropriate. It usually is set by default in the mesh uploader to the name for the part that is used in Blender. But, for example, the two eyes when uploaded may be named for one eye. Just rename the uploaded object appropriately. Also immediately use the object description to set its upload date using the format yyyy.mm.dd (e.g. 2020-08-03 for 3rd August 2020) to be non-ambiguous internationally.
 
-3. Prepare a small prim cube to be used as the "root prim" for each mesh by making a cube of size 0.01m x 0.01m x0.01m. Texture it with the 4x4 blank texture. Set it to 100% transparency. Note: this may be easier after assembly of each part unless you have show transparency on. 
+3. Prepare a small prim cube to be used as the "root prim" for each mesh by making a cube of size 0.01m x 0.01m x0.01m. Texture it with the 4x4white texture. Set it to 100% transparency. Note: this may be easier after assembly of each part unless you have show transparency on. 
 
 4. Rez each mesh piece in world. Rez a copy of the root prim and link the mesh piece (select first) to the root prim (select last). CHECK THIS.... Move the root prim so it will not be outside the mesh avatar when the piece is worn. Its position is not critical as the main mesh piece automatically is located correctly relative to the avatar. To ???? or 0,0,0 wrt to mesh? Name the linked item with the piece name and set its description to the preparation date using the date format yyyy.mm.dd. Note having a separate root prim allows for its name to be anything, or renamed by a user without interfering with the underlying mesh piece name which is used by scripting. 
 
 5. Attach each prepared mesh piece to an avatar by explicitly selecting a suitable attachment point. This point need not be unique but its best to spread the pieces round suitable attachment points rather than attach them all to some single default point ("left hand" will be used if you don't specify an attachment point).
 
-6. Texture the faces of each mesh piece appropriately - usually by selecting the appropriate Bakes on Mesh (bakes) texture (head, upper, lower, eyes), or applying a suitable texture for the part (such as to the eyelashes). Note that if you find it difficult to select a worn mesh item or any face of it, you can edit the mesh piece by looking at the "Worn" items tab in Inventory and selecting "Edit" on the item, and then using the "Select Face" option with the small arrows underneath that to move between the faces. Make sure to avoid the "Root Prim" which should be left with the 4x4 blank texture and set 100% transparent.  Set the "Alpha Mode" to "Alpha masking" with cutoff 128. "Alpha Blending" mode also will work but may conflict with the common use of Alpha Blending in hair and clothing. If you see transparent parts around hair, clothing or eyelashes, check the alpha mode is consistent across all body parts.
+6. Set each mesh piece to "Phantom".
 
-7. Detach each worn mesh piece from the avatar to ensure the settings are all saved.
+7. Texture the faces of each mesh piece appropriately - usually by selecting the appropriate Bakes on Mesh (bakes) texture (head, upper, lower, eyes), or applying a suitable texture for the part (such as to the eyelashes). Note that if you find it difficult to select a worn mesh item or any face of it, you can edit the mesh piece by looking at the "Worn" items tab in Inventory and selecting "Edit" on the item, and then using the "Select Face" option with the small arrows underneath that to move between the faces. Make sure to avoid the "Root Prim" which should be left with the 4x4white texture and set 100% transparent.  Set the "Alpha Mode" to "Alpha masking" with cutoff 128. "Alpha Blending" mode also will work but may conflict with the common use of Alpha Blending in hair and clothing. If you see transparent parts around hair, clothing or eyelashes, check the alpha mode is consistent across all body parts.
 
-8. To create a complete avatar select those mesh parts wanted. Others can be considered as Extras or options.
+8. Detach each worn mesh piece from the avatar to ensure the settings are all saved.
+
+9. To create a complete avatar select those mesh parts wanted. Others can be considered as extras or options.
 
 ## Toenails and Fingernails
 
@@ -62,5 +64,37 @@ These are Roth2 v2 recommended settings from Serie Sumei as a guide...
 ## HUD
 
 Serie Sumei will provide instructions on how to collect the resources needed and instructions to assemble the Ruth2 v4 HUD.
+
+## UUIDs of Shared Skin and Other Textures
+
+UUIDs of already uploaded skin textures for OSGrid and Second Life and included in the Resources box and in the OpenSim Inventory Archive (IAR) are given below. Sharing use of these and taking a copies to other grids rather than uploading fresh copies can improve efficiency for everyone. 
+
+### OSGrid
+
+4x4white 7aa8a1f6-b1d1-4395-a335-f4ac58c37381
+4x4alpha d350575d-4ff6-4c57-b8be-a754e1f3b3bd
+Eyelashes01 41ed17a7-5d55-4368-98f4-4f192c11b30f
+Eyelashes02 931f0388-84d7-43be-8dd8-4b847c13ce62
+Eyelashes02 cdaad651-06a3-4e36-b02b-420d9470bfe7
+LK Female 1 LS Head e0462212-bd66-49e0-ba37-ac495c365ad4
+LK Female 1 LS Upper d6bcf01c-1f78-4060-9415-38966627835f
+LK Female 1 LS Lower 5a2121f4-aece-4b7f-9bd0-c5ea9ba8a058
+LK Professional Lady 1b Head 740f3b0a-78ee-4544-aba4-eff8404f3e28
+LK Professional Lady 1b Upper 21f19eaa-ca57-4e2d-9fc2-f09c8e2a89e0
+LK Professional Lady 1b Lower eff483cd-153f-4b60-aff9-0e4b2ffeea72
+
+### Second Life
+
+4x4white
+4x4alpha
+Eyelashes01
+Eyelashes02
+Eyelashes02
+LK Female 1 LS Head
+LK Female 1 LS Upper
+LK Female 1 LS Lower
+LK Professional Lady 1b Head
+LK Professional Lady 1b Upper
+LK Professional Lady 1b Lower
 
 
