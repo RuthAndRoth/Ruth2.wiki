@@ -75,7 +75,7 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life and included 
      * 4x4alpha d350575d-4ff6-4c57-b8be-a754e1f3b3bd
      * Eyelashes01 41ed17a7-5d55-4368-98f4-4f192c11b30f
      * Eyelashes02 931f0388-84d7-43be-8dd8-4b847c13ce62
-     * Eyelashes02 cdaad651-06a3-4e36-b02b-420d9470bfe7
+     * Eyelashes03 cdaad651-06a3-4e36-b02b-420d9470bfe7
      * LK Female 1 LS Head e0462212-bd66-49e0-ba37-ac495c365ad4
      * LK Female 1 LS Upper d6bcf01c-1f78-4060-9415-38966627835f
      * LK Female 1 LS Lower 5a2121f4-aece-4b7f-9bd0-c5ea9ba8a058
@@ -85,16 +85,16 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life and included 
 
 ### Second Life
 
-     * 4x4white
-     * 4x4alpha
-     * Eyelashes01
-     * Eyelashes02
-     * Eyelashes02
-     * LK Female 1 LS Head
-     * LK Female 1 LS Upper
-     * LK Female 1 LS Lower
-     * LK Professional Lady 1b Head
-     * LK Professional Lady 1b Upper
-     * LK Professional Lady 1b Lower
+     * 4x4white fe95e9e7-88bc-6789-af93-cd52a3f99040
+     * 4x4alpha 7ff84540-3ac4-7366-352a-cf19e3219f88
+     * Eyelashes01 a63598d2-3da7-98e7-fcde-c1d0f8d74b82
+     * Eyelashes02 43433f05-6431-4392-739d-c02886c6f000
+     * Eyelashes03 a6140a1e-a622-55ec-3017-a599fa37f3b6
+     * LK Female 1 LS Head 42e763c0-ae0a-1204-24a8-73595f96b59b
+     * LK Female 1 LS Upper dde28e90-811d-b2c7-5ce9-7cbccb269892
+     * LK Female 1 LS Lower a02169a3-739c-1176-7c37-25602e160620
+     * LK Professional Lady 1b Head e84e0582-0162-1437-18c9-11d13697438a
+     * LK Professional Lady 1b Upper 04374899-7396-684b-ccfe-51f55b5432f2
+     * LK Professional Lady 1b Lower 6f08e779-f299-bcf2-95a8-631661a9c145
 
 
