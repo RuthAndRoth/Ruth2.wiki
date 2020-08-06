@@ -25,13 +25,11 @@
 
 5. Attach each prepared mesh piece to an avatar by explicitly selecting a suitable attachment point. This point need not be unique but its best to spread the pieces round suitable attachment points rather than attach them all to some single default point ("left hand" will be used if you don't specify an attachment point).
 
-6. Set each mesh piece to "Phantom".
+6. Texture the faces of each mesh piece appropriately - usually by selecting the appropriate Bakes on Mesh (bakes) texture (head, upper, lower, eyes), or applying a suitable texture for the part (such as to the eyelashes). Note that if you find it difficult to select a worn mesh item or any face of it, you can edit the mesh piece by looking at the "Worn" items tab in Inventory and selecting "Edit" on the item, and then using the "Select Face" option with the small arrows underneath that to move between the faces. Make sure to avoid the "Root Prim" which should be left with the 4x4white texture and set 100% transparent.  Set the "Alpha Mode" to "Alpha masking" with cutoff 128. "Alpha Blending" mode also will work but may conflict with the common use of Alpha Blending in hair and clothing. If you see transparent parts around hair, clothing or eyelashes, check the alpha mode is consistent across all body parts.
 
-7. Texture the faces of each mesh piece appropriately - usually by selecting the appropriate Bakes on Mesh (bakes) texture (head, upper, lower, eyes), or applying a suitable texture for the part (such as to the eyelashes). Note that if you find it difficult to select a worn mesh item or any face of it, you can edit the mesh piece by looking at the "Worn" items tab in Inventory and selecting "Edit" on the item, and then using the "Select Face" option with the small arrows underneath that to move between the faces. Make sure to avoid the "Root Prim" which should be left with the 4x4white texture and set 100% transparent.  Set the "Alpha Mode" to "Alpha masking" with cutoff 128. "Alpha Blending" mode also will work but may conflict with the common use of Alpha Blending in hair and clothing. If you see transparent parts around hair, clothing or eyelashes, check the alpha mode is consistent across all body parts.
+7. Detach each worn mesh piece from the avatar to ensure the settings are all saved.
 
-8. Detach each worn mesh piece from the avatar to ensure the settings are all saved.
-
-9. To create a complete avatar select those mesh parts wanted. Others can be considered as extras or options.
+8. To create a complete avatar select those mesh parts wanted. Others can be considered as extras or options.
 
 ## Toenails and Fingernails
 
