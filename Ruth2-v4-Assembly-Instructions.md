@@ -11,25 +11,27 @@
 2. Upload each mesh with the following settings in the mesh uploader:
      * For Second Life use Firestorm 6.3.9 (or later) for Second Life only which includes the Havok physics libraries to get reliable mesh upload. Firestorm 6.3.9 includes an updated mesh uploader by Beq Janus.
      * For OpenSimulator use Firestorm 6.3.9 (or later) for OpenSimulator. Firestorm 6.3.9 includes an updated mesh uploader by Beq Janus.
-All mesh elements uploaded have a physics model set from a very simple triangle (PhysicsTriPlane.dae)
+     * Make sure the object name of the uploaded mesh name is appropriate. It usually is set by default in the mesh uploader to the name for the part that is used in Blender. But, for example, the two eyes when uploaded may be named for one eye. Rename such an uploaded object appropriately.
      * Options: Scale 1.0, Do not include textures, include skin weight, do not include joint positions, leave Z offset at zero.
-     * Lower complexity meshes without compromising visual appearance can be obtained by using custom LOD settings, see "Mesh Uploader LOD Recommendations" section below. But the highest setting is always set at the default to get the full resolution mesh.
+     * Lower complexity meshes without compromising visual appearance can be obtained by using custom LOD settings. But the highest and medium settings are always set at the default to get the full resolution mesh at those LODs.
+     * LODs for almost all parts: Default Default 50 50; Eyeballs: Default Default 50 10; Eyelashes: Default Default Default Default.
      * On the Physics tab, select "Lowest" for Physics. Experiments using a TriPlane or Cube .dae mesh model for Physics indicate this does not reduce avatar complexity.
      * Do NOT use generate Normals, Analyze or any of the other mesh uploader tools.
      * Hit "Calculate Weights and Fee" and when that finishes "Upload".
-     * Make sure the object name of the uploaded mesh name is appropriate. It usually is set by default in the mesh uploader to the name for the part that is used in Blender. But, for example, the two eyes when uploaded may be named for one eye. Just rename the uploaded object appropriately. Also immediately use the object description to set its upload date using the format yyyy-mm-dd (e.g. 2020-08-03 for 3rd August 2020) to be non-ambiguous internationally.
 
-3. Prepare a small prim cube to be used as the "root prim" for each mesh by making a cube of size 0.01m x 0.01m x0.01m. Texture it with the 4x4white texture. Set it to 100% transparency. Note: this may be easier after assembly of each part unless you have show transparency on. 
+3. After upload immediately use the object description to set each mesh part's upload date using the format yyyy-mm-dd (e.g. 2020-08-03 for 3rd August 2020) to be non-ambiguous internationally.
 
-4. Rez each mesh piece in world. Rez a copy of the root prim and link the mesh piece (select first) to the root prim (select last). CHECK THIS.... Move the root prim so it will not be outside the mesh avatar when the piece is worn. Its position is not critical as the main mesh piece automatically is located correctly relative to the avatar. To ???? or 0,0,0 wrt to mesh? Name the linked item with the piece name and set its description to the preparation date using the date format yyyy.mm.dd. Note having a separate root prim allows for its name to be anything, or renamed by a user without interfering with the underlying mesh piece name which is used by scripting. 
+4. Prepare a small prim cube to be used as the "root prim" for each mesh by making a cube of size 0.01m x 0.01m x0.01m. Texture it with the 4x4white texture. Set it to 100% transparency. Note: this may be easier after assembly of each part unless you have show transparency on. 
 
-5. Attach each prepared mesh piece to an avatar by explicitly selecting a suitable attachment point. This point need not be unique but its best to spread the pieces round suitable attachment points rather than attach them all to some single default point ("left hand" will be used if you don't specify an attachment point).
+5. Rez each mesh piece in world. Rez a copy of the root prim and link the mesh piece (select first) to the root prim (select last). CHECK THIS.... Move the root prim so it will not be outside the mesh avatar when the piece is worn. Its position is not critical as the main mesh piece automatically is located correctly relative to the avatar. To ???? or 0,0,0 wrt to mesh? Name the linked item with the piece name and set its description to the preparation date using the date format yyyy.mm.dd. Note having a separate root prim allows for its name to be anything, or renamed by a user without interfering with the underlying mesh piece name which is used by scripting. 
 
-6. Texture the faces of each mesh piece appropriately - usually by selecting the appropriate Bakes on Mesh (bakes) texture (head, upper, lower, eyes), or applying a suitable texture for the part (such as to the eyelashes). Note that if you find it difficult to select a worn mesh item or any face of it, you can edit the mesh piece by looking at the "Worn" items tab in Inventory and selecting "Edit" on the item, and then using the "Select Face" option with the small arrows underneath that to move between the faces. Make sure to avoid the "Root Prim" which should be left with the 4x4white texture and set 100% transparent.  Set the "Alpha Mode" to "Alpha masking" with cutoff 128. "Alpha Blending" mode also will work but may conflict with the common use of Alpha Blending in hair and clothing. If you see transparent parts around hair, clothing or eyelashes, check the alpha mode is consistent across all body parts.
+6. Attach each prepared mesh piece to an avatar by explicitly selecting a suitable attachment point. This point need not be unique but its best to spread the pieces round suitable attachment points rather than attach them all to some single default point ("left hand" will be used if you don't specify an attachment point).
 
-7. Detach each worn mesh piece from the avatar to ensure the settings are all saved.
+7. Texture the faces of each mesh piece appropriately - usually by selecting the appropriate Bakes on Mesh (bakes) texture (head, upper, lower, eyes), or applying a suitable texture for the part (such as to the eyelashes). Note that if you find it difficult to select a worn mesh item or any face of it, you can edit the mesh piece by looking at the "Worn" items tab in Inventory and selecting "Edit" on the item, and then using the "Select Face" option with the small arrows underneath that to move between the faces. Make sure to avoid the "Root Prim" which should be left with the 4x4white texture and set 100% transparent.  Set the "Alpha Mode" to "Alpha masking" with cutoff 128. "Alpha Blending" mode also will work but may conflict with the common use of Alpha Blending in hair and clothing. If you see transparent parts around hair, clothing or eyelashes, check the alpha mode is consistent across all body parts.
 
-8. To create a complete avatar select those mesh parts wanted. Others can be considered as extras or options.
+8. Detach each worn mesh piece from the avatar to ensure the settings are all saved.
+
+9. To create a complete avatar select those mesh parts wanted. Others can be considered as extras or options.
 
 ## Toenails and Fingernails
 
@@ -46,18 +48,6 @@ Skin Color Palette RGB Suggestions: e.g., <https://colorswall.com/palette/2513/>
 Glossiness can be reduced for less shine. For a painted nail, change the nail top textures to no transparency, whatever colour or texture you want, and Shininess settings as above.
 
 For the fashionistas you may wish to try using Bakes on Mesh (BoM) skin textures for the underside of each nail, and apply textures to the nails via the "Universal Wearable" using AUX bakes channels. The undersides of the fingernails and toenails, the area normally matched to skin tone, are set to the lower left corner of the texture, so you can use, for example, an upper body skin texture to match skin tones if that part is a reasonable close skin tone match and does not contain creator logos or other decoration. See this advice from Ada Radius at [[Toenails and Fingernails]].
-
-## Mesh Uploader LOD Recommendations
-
-These are Roth2 v2 recommended settings from Serie Sumei as a guide...
-
-     * Roth2 v2 Body - High Default (approx. 19,068), Medium 50% of default (approx. 9,534), Low 5, Lowest 5.
-     * Roth2 v2 Feet - High Default (approx. 4,908), Medium 50% of default (approx. 2453), Low 2, Lowest 2.
-     * Roth2 v2 Full (Body+Feet+Hands+Head) - High Default (approx. 33,538), Medium 50% of default (approx. 16,769), Low 9, Lowest 9.
-     * Roth2 v2 Hands - High Default (approx. 6,488), Medium 50% of default (approx. 3,244), Low 2, Lowest 2.
-     * Roth2 v2 Head - High Default (approx. 3,534), Medium 50% of default (approx. 1,766), Low 8, Lowest 8.
-     * Roth2 v2 Body (Body+Feet+Hands) - High Default (approx. 20,048), Medium 50% of default (approx. 15,023), Low 7, Lowest 7.
-     * Roth2 v2 HeadVNeck (Head+Vneck) - High Default (approx. 3,744), Medium 50% of default (approx. 1,872), Low 5, Lowest 5.
 
 ## HUD
 
