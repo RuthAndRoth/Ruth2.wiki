@@ -4,7 +4,7 @@
      * [[Ruth2 v4 Parts List]]
      * HUD Assembly resources from _TBD_
      * Textures to be used for skins, eyes, eyelashes, HUD skin (or the equivalent UUIDs if already available)
-     * Skin textures in <https://github.com/RuthAndRoth/Skins> Eloh Eliot and Linda Kellie.
+     * Skin textures in <https://github.com/RuthAndRoth/Skins> from Eloh Eliot and Linda Kellie.
      * Eyelashes textures in <https://github.com/RuthAndRoth/Skins> Outworldz.
      * Special low lag 4x4white texture used on some components in <https://github.com/RuthAndRoth/Skins> Ada Radius/4x4 Skins for Avatar Body
 
