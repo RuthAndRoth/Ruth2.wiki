@@ -17,7 +17,7 @@ All mesh elements uploaded have a physics model set from a very simple triangle 
      * On the Physics tab, select "Lowest" for Physics. Experiments using a TriPlane or Cube .dae mesh model for Physics indicate this does not reduce avatar complexity.
      * Do NOT use generate Normals, Analyze or any of the other mesh uploader tools.
      * Hit "Calculate Weights and Fee" and when that finishes "Upload".
-     * Make sure the object name of the uploaded mesh name is appropriate. It usually is set by default in the mesh uploader to the name for the part that is used in Blender. But, for example, the two eyes when uploaded may be named for one eye. Just rename the uploaded object appropriately. Also immediately use the object description to set its upload date using the format yyyy.mm.dd (e.g. 2020-08-03 for 3rd August 2020) to be non-ambiguous internationally.
+     * Make sure the object name of the uploaded mesh name is appropriate. It usually is set by default in the mesh uploader to the name for the part that is used in Blender. But, for example, the two eyes when uploaded may be named for one eye. Just rename the uploaded object appropriately. Also immediately use the object description to set its upload date using the format yyyy-mm-dd (e.g. 2020-08-03 for 3rd August 2020) to be non-ambiguous internationally.
 
 3. Prepare a small prim cube to be used as the "root prim" for each mesh by making a cube of size 0.01m x 0.01m x0.01m. Texture it with the 4x4white texture. Set it to 100% transparency. Note: this may be easier after assembly of each part unless you have show transparency on. 
 
