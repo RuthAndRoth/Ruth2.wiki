@@ -11,12 +11,14 @@
        (Second Life UUID: fe95e9e7-88bc-6789-af93-cd52a3f99040)
 
 2. Upload each mesh with the following settings in the mesh uploader:
-     * For Second Life you must use a viewer with Havok. For OpenSimulator Havok is not available due to licensing constraints.
-     * You can allow the LOD settings to be the defaults, but lower complexity meshes can be obtained by using custom LOD settings, see "Mesh Uploader LOD Recommendations" section below.
+     * For Second Life use Firestorm 6.3.9 (or later) for Second Life only which includes the Havok physics libraries to get reliable mesh upload. Firestorm 6.3.9 includes an updated mesh uploader by Beq Janus.
+     * For OpenSimulator use Firestorm 6.3.9 (or later) for OpenSimulator. Firestorm 6.3.9 includes an updated mesh uploader by Beq Janus.
+All mesh elements uploaded have a physics model set from a very simple triangle (PhysicsTriPlane.dae)
+     * Options: Scale 1.0, Do not include textures, include skin weight, do not include joint positions, leave Z offset at zero.
+     * Lower complexity meshes without compromising visual appearance can be obtained by using custom LOD settings, see "Mesh Uploader LOD Recommendations" section below. But the highest setting is always set at the default to get the full resolution mesh.
      * On the Physics tab, select "Lowest" for Physics. Experiments using a TriPlane or Cube .dae mesh model for Physics indicate this does not reduce avatar complexity.
-     * On the Upload options tab, tick "Include skin weight". Leave the other options such as "Include joint positions" and leave Z offset at zero. 
      * Do NOT use generate Normals, Analyze or any of the other mesh uploader tools.
-     * Hit "Calculate Weights and fee" and when that finishes "Upload".
+     * Hit "Calculate Weights and Fee" and when that finishes "Upload".
      * Make sure the object name of the uploaded mesh name is appropriate. It usually is set by default in the mesh uploader to the name for the part that is used in Blender. But, for example, the two eyes when uploaded may be named for one eye. Just rename the uploaded object appropriately. Also immediately use the object description to set its upload date using the format yyyy.mm.dd (e.g. 2020-08-03 for 3rd August 2020) to be non-ambiguous internationally.
 
 3. Prepare a small prim cube to be used as the "root prim" for each mesh by making a cube of size 0.01m x 0.01m x0.01m. Texture it with the 4x4white texture. Set it to 100% transparency. Note: this may be easier after assembly of each part unless you have show transparency on. 
