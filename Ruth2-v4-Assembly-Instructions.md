@@ -7,8 +7,6 @@
      * Skin textures in <https://github.com/RuthAndRoth/Skins> Eloh Eliot and Linda Kellie.
      * Eyelashes textures in <https://github.com/RuthAndRoth/Skins> Outworldz.
      * Special low lag 4x4white texture used on some components in <https://github.com/RuthAndRoth/Skins> Ada Radius/4x4 Skins for Avatar Body
-       (OSGrid UUID: 7aa8a1f6-b1d1-4395-a335-f4ac58c37381)
-       (Second Life UUID: fe95e9e7-88bc-6789-af93-cd52a3f99040)
 
 2. Upload each mesh with the following settings in the mesh uploader:
      * For Second Life use Firestorm 6.3.9 (or later) for Second Life only which includes the Havok physics libraries to get reliable mesh upload. Firestorm 6.3.9 includes an updated mesh uploader by Beq Janus.
