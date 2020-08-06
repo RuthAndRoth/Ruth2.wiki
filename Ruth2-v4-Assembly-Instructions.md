@@ -82,6 +82,8 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life and included 
      * LK Professional Lady 1b Head 740f3b0a-78ee-4544-aba4-eff8404f3e28
      * LK Professional Lady 1b Upper 21f19eaa-ca57-4e2d-9fc2-f09c8e2a89e0
      * LK Professional Lady 1b Lower eff483cd-153f-4b60-aff9-0e4b2ffeea72
+     * Hair Base Light Blonde 95c60f47-b078-44c4-a2a3-27bad68dee19
+     * Hair Base Light Brown 8e0d6fd2-4467-4d24-b7af-a7c3bd9505ec
 
 ### Second Life
 
@@ -96,5 +98,6 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life and included 
      * LK Professional Lady 1b Head e84e0582-0162-1437-18c9-11d13697438a
      * LK Professional Lady 1b Upper 04374899-7396-684b-ccfe-51f55b5432f2
      * LK Professional Lady 1b Lower 6f08e779-f299-bcf2-95a8-631661a9c145
-
+     * Hair Base Light Blonde 9d47b801-c2e6-8c88-4656-ac49ff906513
+     * Hair Base Light Brown ab5b376b-1e0b-df3c-ec13-d9f83a77b81c
 
