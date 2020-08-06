@@ -71,8 +71,8 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life and included 
 
 ### OSGrid
 
-     * 4x4white 7aa8a1f6-b1d1-4395-a335-f4ac58c37381
      * 4x4alpha d350575d-4ff6-4c57-b8be-a754e1f3b3bd
+     * 4x4white 7aa8a1f6-b1d1-4395-a335-f4ac58c37381
      * Eyelashes01 41ed17a7-5d55-4368-98f4-4f192c11b30f
      * Eyelashes02 931f0388-84d7-43be-8dd8-4b847c13ce62
      * Eyelashes03 cdaad651-06a3-4e36-b02b-420d9470bfe7
@@ -85,8 +85,8 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life and included 
 
 ### Second Life
 
-     * 4x4white fe95e9e7-88bc-6789-af93-cd52a3f99040
      * 4x4alpha 7ff84540-3ac4-7366-352a-cf19e3219f88
+     * 4x4white fe95e9e7-88bc-6789-af93-cd52a3f99040
      * Eyelashes01 a63598d2-3da7-98e7-fcde-c1d0f8d74b82
      * Eyelashes02 43433f05-6431-4392-739d-c02886c6f000
      * Eyelashes03 a6140a1e-a622-55ec-3017-a599fa37f3b6
