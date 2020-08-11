@@ -1,3 +1,8 @@
+Information on avatar complexity and mesh rendering costs at:
+
+* http://wiki.secondlife.com/wiki/Avatar_Rendering_Complexity
+* http://wiki.secondlife.com/wiki/Mesh/Rendering_weight
+
 Experiments with Ruth2 v4 mesh parts to establish their avatar complexity...
 
 ## Experiments with main "Ruth2v4Draft9" (as at Draft11 10-Aug-2020)
