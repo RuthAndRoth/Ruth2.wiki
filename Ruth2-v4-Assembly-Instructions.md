@@ -91,12 +91,12 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life and included 
      * Eyelashes03 a6140a1e-a622-55ec-3017-a599fa37f3b6
      * LK Female 1 Head 42e763c0-ae0a-1204-24a8-73595f96b59b
      * LK Female 1 Upper dde28e90-811d-b2c7-5ce9-7cbccb269892
-     * LK Female 1 Upper Business
-     * LK Female 1 Lower Bushy
-     * LK Female 1 Lower Business
-     * LK Female 1 Lower Extra Bushy
+     * LK Female 1 Upper Business 34d6bb02-53bd-a329-f319-13afd28b81b1
+     * LK Female 1 Lower Bushy 7e34a173-1045-98b0-2eb9-305b118b3b6a
+     * LK Female 1 Lower Business 63b32f03-ef12-4547-c0e5-717e75f4c950
+     * LK Female 1 Lower Extra Bushy e8ee0f0b-e8f5-5b8b-1287-89a0371f9290
      * LK Female 1 Lower Landing Strip a02169a3-739c-1176-7c37-25602e160620
-     * LK Female 1 Lower Shaved
+     * LK Female 1 Lower Shaved 689d8a22-d9b3-1aba-c258-9409337ac3fb
      * LK Professional Lady 1b Head e84e0582-0162-1437-18c9-11d13697438a
      * LK Professional Lady 1b Upper 04374899-7396-684b-ccfe-51f55b5432f2
      * LK Professional Lady 1b Lower 6f08e779-f299-bcf2-95a8-631661a9c145
