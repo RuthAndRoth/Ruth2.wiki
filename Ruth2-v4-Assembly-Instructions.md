@@ -68,9 +68,14 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life and included 
      * Eyelashes01 41ed17a7-5d55-4368-98f4-4f192c11b30f
      * Eyelashes02 931f0388-84d7-43be-8dd8-4b847c13ce62
      * Eyelashes03 cdaad651-06a3-4e36-b02b-420d9470bfe7
-     * LK Female 1 LS Head e0462212-bd66-49e0-ba37-ac495c365ad4
-     * LK Female 1 LS Upper d6bcf01c-1f78-4060-9415-38966627835f
-     * LK Female 1 LS Lower 5a2121f4-aece-4b7f-9bd0-c5ea9ba8a058
+     * LK Female 1 Head e0462212-bd66-49e0-ba37-ac495c365ad4
+     * LK Female 1 Upper d6bcf01c-1f78-4060-9415-38966627835f
+     * LK Female 1 Upper Business 70c8313f-bab7-4515-8df1-970fe5fefe38
+     * LK Female 1 Lower Bushy a047f34a-35d8-4cb9-a0d8-8a4719b52140
+     * LK Female 1 Lower Business 96da7a88-3678-46a5-a6f0-ebbb6a61a108
+     * LK Female 1 Lower Extra Bushy 8b360686-e236-4d06-871a-ed0136f9714e
+     * LK Female 1 Lower Landing Strip 5a2121f4-aece-4b7f-9bd0-c5ea9ba8a058
+     * LK Female 1 Lower Shaved 6dcd2b78-050d-4fb6-a639-89366dcabadf
      * LK Professional Lady 1b Head 740f3b0a-78ee-4544-aba4-eff8404f3e28
      * LK Professional Lady 1b Upper 21f19eaa-ca57-4e2d-9fc2-f09c8e2a89e0
      * LK Professional Lady 1b Lower eff483cd-153f-4b60-aff9-0e4b2ffeea72
@@ -84,12 +89,16 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life and included 
      * Eyelashes01 a63598d2-3da7-98e7-fcde-c1d0f8d74b82
      * Eyelashes02 43433f05-6431-4392-739d-c02886c6f000
      * Eyelashes03 a6140a1e-a622-55ec-3017-a599fa37f3b6
-     * LK Female 1 LS Head 42e763c0-ae0a-1204-24a8-73595f96b59b
-     * LK Female 1 LS Upper dde28e90-811d-b2c7-5ce9-7cbccb269892
-     * LK Female 1 LS Lower a02169a3-739c-1176-7c37-25602e160620
+     * LK Female 1 Head 42e763c0-ae0a-1204-24a8-73595f96b59b
+     * LK Female 1 Upper dde28e90-811d-b2c7-5ce9-7cbccb269892
+     * LK Female 1 Upper Business
+     * LK Female 1 Lower Bushy
+     * LK Female 1 Lower Business
+     * LK Female 1 Lower Extra Bushy
+     * LK Female 1 Lower Landing Strip a02169a3-739c-1176-7c37-25602e160620
+     * LK Female 1 Lower Shaved
      * LK Professional Lady 1b Head e84e0582-0162-1437-18c9-11d13697438a
      * LK Professional Lady 1b Upper 04374899-7396-684b-ccfe-51f55b5432f2
      * LK Professional Lady 1b Lower 6f08e779-f299-bcf2-95a8-631661a9c145
      * Hair Base Light Blonde 9d47b801-c2e6-8c88-4656-ac49ff906513
      * Hair Base Light Brown ab5b376b-1e0b-df3c-ec13-d9f83a77b81c
-
