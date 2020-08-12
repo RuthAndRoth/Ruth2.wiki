@@ -47,15 +47,13 @@ One suggestion from Ai Austin for setup is as follows:
      * nail top surface front edge: 4x4 white; color: 232,227,222; transparency 30%; glow 0.01 | bumpiness None | shininess Use texture 4x4 white; Glossiness 200; Environment 20, Color 255,255,255.
      * nail underside: 4x4 white; color: (skin tone e.g. 161,102,94); transparency 0%; glow 0.00 | bumpiness None | shininess Use texture 4x4 white; Glossiness 200; Environment 20; Color 255,255,255.
 
-Skin Color Palette RGB Suggestions by, e.g., <https://colorswall.com/palette/2513/>.
-
-* Palette Human skin tone color palette has 6 HEX, RGB codes colors:
+Skin Color Palette RGB Suggestions by, e.g., <https://colorswall.com/palette/2513/> has 6 HEX, RGB codes colors:
 * HEX: #c58c85 RGB: (197, 140, 133)
 * HEX: #ecbcb4 RGB: (236, 188, 180)
 * HEX: #d1a3a4 RGB: (209, 163, 164)
 * HEX: #a1665e RGB: (161, 102, 94)
 * HEX: #503335 RGB: (80, 51, 53)
-* HEX: #592f2a RGB: (89, 47, 42).
+* HEX: #592f2a RGB: (89, 47, 42)
 
 ![colorswall.com/palette/2513 - Human Skin Tone Color Palette](https://github.com/RuthAndRoth/Ruth2/blob/master/Wiki/Human-Skin-Tone-Color-Palette-Colorswall-2513.png)
 
