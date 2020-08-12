@@ -55,7 +55,7 @@ For the fashionistas you may wish to try using Bakes on Mesh (BoM) skin textures
 
 ## HUD
 
-Serie Sumei will provide instructions on how to collect the resources needed and instructions to assemble the Ruth2 v4 HUD.
+See [[HUD Assembly and Scripting]]
 
 ## UUIDs of Shared Skin and Other Textures
 
