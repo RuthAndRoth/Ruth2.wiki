@@ -12,7 +12,8 @@ Experiments with Ruth2 v4 mesh parts to establish their avatar complexity...
 * NoP=No Root Prim; P=With 0.1m Cube Root Prim with 4x4white texture set 100% transparent
 * Alpha Mode is Blending or Alpha Mask with Cutoff 128
 
-![Avatar Complexity Experiment with Differences on Physics, Root Prim and Alpha Mode ](https://github.com/RuthAndRoth/Ruth2/blob/master/Documentation/Wiki/2020-08-10-Ruth2v4-Main-Part-Complexity.jpg)
+![Avatar Complexity Experiment with Differences on Physics, Root Prim and Alpha Mode ](https://github.com/RuthAndRoth/Ruth2/blob/master/Wiki/2020-08-10-Ruth2v4-Main-Part-Complexity.jpg)
+
 
 ### No Texturing, No Root Prim, as Uploaded
 
