@@ -6,6 +6,8 @@ Welcome to the Ruth2 wiki!
 
 [[Toenails and Fingernails]]
 
+[[HUD Assembly and Scripting]]
+
 [[Avatar Complexity]]
 
 [[Ruth2 v4 To Do List]]
