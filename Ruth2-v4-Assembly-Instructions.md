@@ -43,17 +43,21 @@ The fingernails and toenails are structured with three faces to provide a range 
 
 One suggestion from Ai Austin for setup is as follows:
 
-     * nail top surface main part: 4x4 white; color: 255,255,255; transparency 80%; glow 0.01 | bumpiness None | shininess Use texture 4x4 white; Glossiness 200; Environment 20; Color 255,255,255.
-     * nail top surface front edge: 4x4 white; color: 232,227,222; transparency 30%; glow 0.01 | bumpiness None | shininess Use texture 4x4 white; Glossiness 200; Environment 20, Color 255,255,255.
+     * nail top surface main part: 4x4 white; color: 232,227,222; transparency 80%; glow 0.01 | bumpiness None | shininess Use texture 4x4 white; Glossiness 200; Environment 20; Color 255,255,255.
+     * nail top surface front edge: 4x4 white; color: 232,227,222; transparency 20%; glow 0.01 | bumpiness None | shininess Use texture 4x4 white; Glossiness 200; Environment 20, Color 255,255,255.
      * nail underside: 4x4 white; color: (skin tone e.g. 161,102,94); transparency 0%; glow 0.00 | bumpiness None | shininess Use texture 4x4 white; Glossiness 200; Environment 20; Color 255,255,255.
 
-Skin Color Palette RGB Suggestions by, e.g., <https://colorswall.com/palette/2513/> has 6 HEX, RGB codes colors:
-* HEX: #c58c85 RGB: (197, 140, 133)
-* HEX: #ecbcb4 RGB: (236, 188, 180)
-* HEX: #d1a3a4 RGB: (209, 163, 164)
-* HEX: #a1665e RGB: (161, 102, 94)
-* HEX: #503335 RGB: (80, 51, 53)
-* HEX: #592f2a RGB: (89, 47, 42)
+Skin Color Palette RGB Suggestions by, e.g., <https://colorswall.com/palette/2513/> has 6 HEX, RGB, LSL codes colors:
+
+     * HEX: #c58c85    RGB: (197, 140, 133)   LSL: (0.773, 0.549, 0.549)
+     * HEX: #ecbcb4    RGB: (236, 188, 180)   LSL: (0.925, 0.737, 0.706)
+     * HEX: #d1a3a4    RGB: (209, 163, 164)   LSL: (0.820, 0.639, 0.643)
+     * HEX: #a1665e    RGB: (161, 102, 94)    LSL: (0.631, 0.400, 0.369)
+     * HEX: #503335    RGB: (80, 51, 53)      LSL: (0.314, 0.200, 0.208)
+     * HEX: #592f2a    RGB: (89, 47, 42)      LSL: (0.349, 0.184, 0.165)
+
+     * Nail Tint:
+       HEX: #e8e3de    RGB: (232, 227, 222)   LSL: (0.910, 0.890, 0.871) 
 
 ![colorswall.com/palette/2513 - Human Skin Tone Color Palette](https://github.com/RuthAndRoth/Ruth2/blob/master/Wiki/Human-Skin-Tone-Color-Palette-Colorswall-2513.png)
 4x4 textures for these skin tones can be found at <https://github.com/RuthAndRoth/Skins/tree/master/RuthAndRoth/4x4%20Skin%20Tones>
