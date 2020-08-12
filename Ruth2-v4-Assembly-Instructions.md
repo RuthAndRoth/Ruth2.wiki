@@ -56,6 +56,7 @@ Skin Color Palette RGB Suggestions by, e.g., <https://colorswall.com/palette/251
 * HEX: #592f2a RGB: (89, 47, 42)
 
 ![colorswall.com/palette/2513 - Human Skin Tone Color Palette](https://github.com/RuthAndRoth/Ruth2/blob/master/Wiki/Human-Skin-Tone-Color-Palette-Colorswall-2513.png)
+4x4 textures for these skin tones can be found at <https://github.com/RuthAndRoth/Skins/tree/master/RuthAndRoth/4x4%20Skin%20Tones>
 
 Glossiness can be reduced for less shine. For a painted nail, change the nail top textures to no transparency, whatever colour or texture you want, and Shininess settings as above.
 
