@@ -25,7 +25,7 @@
 
 5. Rez each mesh piece in world. Rez a copy of the root prim and link the mesh piece (select first) to the root prim (select last). Move the root prim so it will not be outside the mesh avatar when the piece is worn. Its position is not critical as the main mesh piece automatically is located correctly relative to the avatar. Name the linked item with the piece name and set its description to the preparation date using the date format yyyy.mm.dd. Note having a separate root prim allows for its name to be anything, or renamed by a user without interfering with the underlying mesh piece name which is used by scripting. 
 
-6. Set each mesh piece to Phantom". This is not relevant when the mesh is worn on the avatar, but could be useful if the mesh is rezzed in world.
+6. Set each mesh piece to "Phantom". This is not relevant when the mesh is worn on the avatar, but could be useful if the mesh is rezzed in world.
 
 7. Attach each prepared mesh piece to an avatar by explicitly selecting a suitable attachment point. This point need not be unique but its best to spread the pieces round suitable attachment points rather than attach them all to some single default point ("left hand" will be used if you don't specify an attachment point).
 
@@ -47,7 +47,17 @@ One suggestion from Ai Austin for setup is as follows:
      * nail top surface front edge: 4x4 white; color: 232,227,222; transparency 30%; glow 0.01 | bumpiness None | shininess Use texture 4x4 white; Glossiness 200; Environment 20, Color 255,255,255.
      * nail underside: 4x4 white; color: (skin tone e.g. 161,102,94); transparency 0%; glow 0.00 | bumpiness None | shininess Use texture 4x4 white; Glossiness 200; Environment 20; Color 255,255,255.
 
-Skin Color Palette RGB Suggestions: e.g., <https://colorswall.com/palette/2513/>.
+Skin Color Palette RGB Suggestions by, e.g., <https://colorswall.com/palette/2513/>.
+
+* Palette Human skin tone color palette has 6 HEX, RGB codes colors:
+* HEX: #c58c85 RGB: (197, 140, 133)
+* HEX: #ecbcb4 RGB: (236, 188, 180)
+* HEX: #d1a3a4 RGB: (209, 163, 164)
+* HEX: #a1665e RGB: (161, 102, 94)
+* HEX: #503335 RGB: (80, 51, 53)
+* HEX: #592f2a RGB: (89, 47, 42).
+
+![colorswall.com/palette/2513 - Human Skin Tone Color Palette](https://github.com/RuthAndRoth/Ruth2/blob/master/Wiki/Human-Skin-Tone-Color-Palette-Colorswall-2513.png)
 
 Glossiness can be reduced for less shine. For a painted nail, change the nail top textures to no transparency, whatever colour or texture you want, and Shininess settings as above.
 
