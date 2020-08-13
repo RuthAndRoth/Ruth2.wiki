@@ -14,7 +14,7 @@
      * Make sure the object name of the uploaded mesh name is appropriate. It usually is set by default in the mesh uploader to the name for the part that is used in Blender. But, for example, the two eyes when uploaded may be named for one eye. Rename such an uploaded object appropriately.
      * Options: Scale 1.0, Do not include textures, include skin weight, do not include joint positions, leave Z offset at zero.
      * Lower complexity meshes without compromising visual appearance can be obtained by using custom LOD settings. But the highest and medium settings are always set at the default to get the full resolution mesh at those LODs.
-     * LODs for parts: Body elements with Torso and Legs: Default Default 100 100 (enables two legs to show); Eyeballs: Default Default 50 10; Eyelashes: Default Default Default Default; All other parts: Default Default 50 50.
+     * LODs for parts: Body elements with Torso and Legs: Default Default 100 100 (enables two legs to show); Eyeballs: Default Default 50 10; Eyelashes: Default Default Default Default; All nails: Default Default 20 20; All other parts: Default Default 50 50.
      * On the Physics tab, select "Lowest" for Physics. Experiments using a TriPlane or Cube .dae mesh model for Physics indicate this does not reduce avatar complexity.
      * Do NOT use generate Normals, Analyze or any of the other mesh uploader tools.
      * Hit "Calculate Weights and Fee" and when that finishes "Upload".
