@@ -32,7 +32,7 @@ The center of these faces are x=.09, y=.1
 
 The undersides of the nail tips are stacked at x=.85, y=.1
 
-##fingernail and toenail vert and tri count.
+## Fingernail and Toenail Vertices and Triangle Counts
 
 * FeetFlatToenails     1624 verts, 3420 tris 
 * FeetHighToenails    1590 verts, 3352 tris 
