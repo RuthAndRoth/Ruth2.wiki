@@ -7,7 +7,7 @@ Information on avatar complexity and mesh rendering costs at:
 
 Using Assembly Instructions as at 14-Aug-2020 and recommended LODs for Mesh uploader for each part.
 
-![2020-08-14-Ruth2-v4-Draft11-Avatar-Complexity](https://github.com/RuthAndRoth/Ruth2/blob/master/Wiki/2020-08-14-Ruth2-v4-Draft11-Avatar-Complexity.jpg)
+![2020-08-13-Ruth2-v4-Draft11-Avatar-Complexity](https://github.com/RuthAndRoth/Ruth2/blob/master/Wiki/2020-08-13-Ruth2-v4-Draft11-Avatar-Complexity.jpg)
 
 ## Experiments with main "Ruth2v4Draft9" (as at Draft11 10-Aug-2020)
 
