@@ -43,8 +43,8 @@ The fingernails and toenails are structured with three faces to provide a range 
 
 One suggestion from Ai Austin for setup is as follows:
 
-     * nail top surface main part: 4x4 white; color: 232,227,222; transparency 80%; glow 0.01 | bumpiness None | shininess Use texture 4x4 white; Glossiness 200; Environment 20; Color 255,255,255.
-     * nail top surface front edge: 4x4 white; color: 232,227,222; transparency 20%; glow 0.01 | bumpiness None | shininess Use texture 4x4 white; Glossiness 200; Environment 20, Color 255,255,255.
+     * nail top surface main part: 4x4 white; color: 236, 224, 220 (pink tint); transparency 80%; glow 0.01 | bumpiness None | shininess Use texture 4x4 white; Glossiness 200; Environment 20; Color 255,255,255.
+     * nail top surface front edge: 4x4 white; color: 232,227,222 (cream tint); transparency 20%; glow 0.01 | bumpiness None | shininess Use texture 4x4 white; Glossiness 200; Environment 20, Color 255,255,255.
      * nail underside: 4x4 white; color: (skin tone e.g. 161,102,94); transparency 0%; glow 0.00 | bumpiness None | shininess Use texture 4x4 white; Glossiness 200; Environment 20; Color 255,255,255.
 
 Skin Color Palette RGB Suggestions by, e.g., <https://colorswall.com/palette/2513/> has 6 HEX, RGB, LSL codes colors:
