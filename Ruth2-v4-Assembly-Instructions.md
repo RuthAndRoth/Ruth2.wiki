@@ -56,8 +56,9 @@ Skin Color Palette RGB Suggestions by, e.g., <https://colorswall.com/palette/251
      * HEX: #503335    RGB: (80, 51, 53)      LSL: (0.314, 0.200, 0.208)
      * HEX: #592f2a    RGB: (89, 47, 42)      LSL: (0.349, 0.184, 0.165)
 
-     * Nail Tint:
-       HEX: #e8e3de    RGB: (232, 227, 222)   LSL: (0.910, 0.890, 0.871) 
+     * Nail Tints:
+       HEX: #e8e3de    RGB: (232, 227, 222)   LSL: (0.910, 0.890, 0.871) Cream
+       HEX: #ece0dc    RGB: (236, 224, 220)   LSL: (0.925, 0.878, 0.863) Pink
 
 ![colorswall.com/palette/2513 - Human Skin Tone Color Palette](https://github.com/RuthAndRoth/Ruth2/blob/master/Wiki/Human-Skin-Tone-Color-Palette-Colorswall-2513.png)
 4x4 textures for these skin tones can be found at <https://github.com/RuthAndRoth/Skins/tree/master/RuthAndRoth/4x4%20Skin%20Tones>
