@@ -85,7 +85,7 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life and included 
      * LK Female 1 Head e0462212-bd66-49e0-ba37-ac495c365ad4
      * LK Female 1 Upper d6bcf01c-1f78-4060-9415-38966627835f
      * LK Female 1 Upper Business 70c8313f-bab7-4515-8df1-970fe5fefe38
-     * LK Female 1 Lower Bushy a047f34a-35d8-4cb9-a0d8-8a4719b52140
+     * LK Female 1 Lower Normal a047f34a-35d8-4cb9-a0d8-8a4719b52140
      * LK Female 1 Lower Business 96da7a88-3678-46a5-a6f0-ebbb6a61a108
      * LK Female 1 Lower Extra Bushy 8b360686-e236-4d06-871a-ed0136f9714e
      * LK Female 1 Lower Landing Strip 5a2121f4-aece-4b7f-9bd0-c5ea9ba8a058
@@ -106,7 +106,7 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life and included 
      * LK Female 1 Head 42e763c0-ae0a-1204-24a8-73595f96b59b
      * LK Female 1 Upper dde28e90-811d-b2c7-5ce9-7cbccb269892
      * LK Female 1 Upper Business 34d6bb02-53bd-a329-f319-13afd28b81b1
-     * LK Female 1 Lower Bushy 7e34a173-1045-98b0-2eb9-305b118b3b6a
+     * LK Female 1 Lower Normal 7e34a173-1045-98b0-2eb9-305b118b3b6a
      * LK Female 1 Lower Business 63b32f03-ef12-4547-c0e5-717e75f4c950
      * LK Female 1 Lower Extra Bushy e8ee0f0b-e8f5-5b8b-1287-89a0371f9290
      * LK Female 1 Lower Landing Strip a02169a3-739c-1176-7c37-25602e160620
