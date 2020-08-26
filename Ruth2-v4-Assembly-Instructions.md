@@ -93,6 +93,15 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life and included 
      * LK Professional Lady 1b Head 740f3b0a-78ee-4544-aba4-eff8404f3e28
      * LK Professional Lady 1b Upper 21f19eaa-ca57-4e2d-9fc2-f09c8e2a89e0
      * LK Professional Lady 1b Lower eff483cd-153f-4b60-aff9-0e4b2ffeea72
+     * Ruth2 v3 HUD 1 U4U Head  a638c4f4-b5f4-49b3-919b-38abfc6b97f2
+     * Ruth2 v3 HUD 1 U4U Upper 0d9956c0-98f5-4914-984b-382644ee502d
+     * Ruth2 v3 HUD 1 U4U Lower 24cdde95-4afd-4bfa-b172-a09b2ec71281
+     * Ruth2 v3 HUD 4 EE Head  28563855-f964-4667-ab95-7498fa2e60d7
+     * Ruth2 v3 HUD 4 EE Upper 741b7ddc-3e2e-466e-838f-3fa1a9556167
+     * Ruth2 v3 HUD 4 EE Lower 90464663-4767-4e8a-88fc-dd4a758a7aa8
+     * Ruth2 v3 HUD 5 U4U Head  cfd192c3-6cb2-4488-9a09-2c97a1e089b2
+     * Ruth2 v3 HUD 5 U4U Upper 6aade859-4f2d-4d1f-b98d-929e8f5c0fe0
+     * Ruth2 v3 HUD 5 U4U Lower 74600efc-af08-42de-a121-d712a51b1386
      * Hair Base Light Blonde 95c60f47-b078-44c4-a2a3-27bad68dee19
      * Hair Base Light Brown 8e0d6fd2-4467-4d24-b7af-a7c3bd9505ec
 
@@ -114,5 +123,14 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life and included 
      * LK Professional Lady 1b Head e84e0582-0162-1437-18c9-11d13697438a
      * LK Professional Lady 1b Upper 04374899-7396-684b-ccfe-51f55b5432f2
      * LK Professional Lady 1b Lower 6f08e779-f299-bcf2-95a8-631661a9c145
+     * Ruth2 v3 HUD 1 U4U Head  7d0a9a3a-5c84-44e9-eabd-525ac4c58364
+     * Ruth2 v3 HUD 1 U4U Upper b79cecaa-ea44-2773-9a57-90633c08f6d1
+     * Ruth2 v3 HUD 1 U4U Lower c1c28dc4-4fc9-f8fa-4d8a-60cdfcb81405
+     * Ruth2 v3 HUD 4 EE Head  b4134824-9cd1-335c-912a-5222e11a115a
+     * Ruth2 v3 HUD 4 EE Upper 600049fd-9781-4914-641b-eb2ba51d3151
+     * Ruth2 v3 HUD 4 EE Lower b8dd42a1-d5c6-0ea7-5965-5a64e0426f84
+     * Ruth2 v3 HUD 5 U4U Head  07d2c741-0829-27d0-982b-ac103349137a
+     * Ruth2 v3 HUD 5 U4U Upper ea946000-0155-da2b-1a58-38b53c0f2aa5
+     * Ruth2 v3 HUD 5 U4U Lower ea946000-0155-da2b-1a58-38b53c0f2aa5
      * Hair Base Light Blonde 9d47b801-c2e6-8c88-4656-ac49ff906513
      * Hair Base Light Brown ab5b376b-1e0b-df3c-ec13-d9f83a77b81c
