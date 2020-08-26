@@ -130,7 +130,7 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life and included 
      * Ruth2 v3 HUD 4 EE Upper 600049fd-9781-4914-641b-eb2ba51d3151
      * Ruth2 v3 HUD 4 EE Lower b8dd42a1-d5c6-0ea7-5965-5a64e0426f84
      * Ruth2 v3 HUD 5 U4U Head  07d2c741-0829-27d0-982b-ac103349137a
-     * Ruth2 v3 HUD 5 U4U Upper ea946000-0155-da2b-1a58-38b53c0f2aa5
+     * Ruth2 v3 HUD 5 U4U Upper 518063b1-4d33-06a2-ea56-02a2ab479052
      * Ruth2 v3 HUD 5 U4U Lower ea946000-0155-da2b-1a58-38b53c0f2aa5
      * Hair Base Light Blonde 9d47b801-c2e6-8c88-4656-ac49ff906513
      * Hair Base Light Brown ab5b376b-1e0b-df3c-ec13-d9f83a77b81c
