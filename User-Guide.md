@@ -1,20 +1,20 @@
-# Ruth2 - Open Source Mesh Avatar for Virtual Worlds
+**Ruth2 - Open Source Mesh Avatar for Virtual Worlds**
 
 Ruth2 is a low-poly mesh body specifically designed for OpenSimulator. It is built to use standard Second Life(TM) UV maps using a scratch-built open source mesh by Shin Ingen, Ada Radius and other contributors from the OpenSimulator Community.
 
-# BAKES ON MESH
+## BAKES ON MESH
 
 Ruth2 v4 is designed to work well with Bakes on Mesh. It has a simple alpha masking capability without needing many separate mesh parts. Alpha masks can be worn to give more control over hidden areas. As an alternative to Bakes on Mesh skin textures may also be applied, but you should then add a full body alpha mask to hide the underlying system avatar.
 
 The "Ruth2 v4 Mesh Avatar" box contents are designed so that they form a complete initial avatar using Bakes on Mesh. Flat (posable), Medium and High Feet will all be attached as well as related toenails, and a number of fingernail options. You can remove the options you don't want to wear. You can switch to your own shape, skin, eyes and hair and/or use the HUD to change your appearance. Some example skins, hair, clothing  and a range of alpha masks are provided in the "Ruth2 v4 Extras" box.
 
-# HUD
+## HUD
 
 Ruth2 v4 uses a single combination HUD for alpha masking, skin and eye texture application and other features. The skins and eyes that are available are set via a notecard (!CONFIG) in the Contents of the HUD which can be edited to incorporate your own skins (10 slots are available) and/or eye textures (5 slots are available).
 
-# BOX CONTENTS
+## BOX CONTENTS
 
-## Ruth2 v4 - Mesh Avatar
+### Ruth2 v4 - Mesh Avatar
 
 This is the normal distribution box and is designed so that once unpacked its contents can be "worn" and then adjusted to a user's needs.
 * !README, !LICENSE and !CHANGES
@@ -30,7 +30,7 @@ This is the normal distribution box and is designed so that once unpacked its co
 * Initial skin, shape, basic eyes, basic hair, and basic hair tattoo
 * Basic underwear
 
-## Ruth2 v4 - Mesh Avatar - Business
+### Ruth2 v4 - Mesh Avatar - Business
 
 A special version of Ruth2 v4 with smoother body shape. This is the normal Business-friendly distribution box and is designed so that once unpacked its contents can be "worn" and then adjusted to a user's needs.
 * !README, !LICENSE and !CHANGES
@@ -46,7 +46,7 @@ A special version of Ruth2 v4 with smoother body shape. This is the normal Busin
 * Initial skin, shape, basic eyes, basic hair, and basic hair tattoo
 * Basic underwear
 
-## Ruth2 v4 - Extras
+### Ruth2 v4 - Extras
 
 This is a box of useful extra elements and options.
 * !README-EXTRAS and !LICENSE
@@ -67,14 +67,14 @@ This is a box of useful extra elements and options.
 * Sample hair tattoos
 * Sample universal wearables for nail textures
 
-## Ruth2 v4 - Resources
+### Ruth2 v4 - Resources
 
 This box is not normally needed. It contains textures and other resources with original UUIDs as used within the other assets.
 This can be useful of moving the assets across grid, or to repair elements.
 * !README-RESOURCES and !LICENSE
 * Skin and eye textures used in default HUD
 
-## Ruth2 v4 - Mesh Uploads
+### Ruth2 v4 - Mesh Uploads
 
 This box is not normally needed. It contains mesh for all Ruth2 v4 elements as originally uploaded with LOD settings described in
 https://github.com/RuthAndRoth/Ruth2/wiki/Ruth2-v4-Assembly-Instructions
@@ -82,7 +82,7 @@ and before attaching a root prim or any texturing and addition of scripts.
 * !README-MESH-UPLOADS and !LICENSE
 * Collada (.dae) Mesh for all Ruth2 v4 elements as originally uploaded
 
-# APPEARANCE SLIDERS
+## APPEARANCE SLIDERS
 
 See this Wiki page for information on Bento Mesh Bodies and Heads...
 <http://wiki.secondlife.com/wiki/Project_Bento_Resources_and_Information>
@@ -99,7 +99,7 @@ The following avatar appearance slider controls are not supported due to technic
 * Chin Cleft
 * Upper Chin Cleft
 
-# KNOWN ISSUES AND TROUBLESHOOTING
+## KNOWN ISSUES AND TROUBLESHOOTING
 
 Ruth2 v4 with attached Bento head will work with most shapes. The headless body, to use with system head or other mesh head, will work well with the sliders except body fat, and extremes to neck length and thickness, because of the neck seam. There are a few head sliders that don't work: Head Shape, Ear Angle, Jowls, Chin Cleft. 
 
@@ -107,7 +107,7 @@ Texture Alpha Mode - Alpha Blending or Alpha Masking? Ruth2 v4 is set initially 
 
 Foot skin problems? For best result, paint over the system toenails and remove as much detail as you can from your foot skin that is probably designed for the system avatar's duck feet.
 
-# RUTHANDROTH COMMUNITY
+## RUTHANDROTH COMMUNITY
 
 Please contribute via the GitHub Repository and send your feedback by posting to the Discord Channel.
 
@@ -120,7 +120,7 @@ Please contribute via the GitHub Repository and send your feedback by posting to
 * OpenSim Group: OSGrid RuthAndRoth
 * OpenSim Region: OSGrid RuthAndRoth hop://login.osgrid.org/RuthAndRoth/128/128/26
 
-# CREDITS
+## CREDITS
 
 * Original Ruth 2.0 RC#1 to RC#3 mesh by Shin Ingen with rigging and vertex weight maps by Ada Radius.
 * Revised mesh, rigging and vertex weight maps by Ada Radius.
