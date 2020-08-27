@@ -1,5 +1,7 @@
 Welcome to the Ruth2 wiki!
 
+[[User Guide]]
+
 [[Ruth2 v4 Assembly Instructions]]
 
 [[Ruth2 v4 Parts List]]
