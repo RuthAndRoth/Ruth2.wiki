@@ -1,4 +1,4 @@
-Ruth2 - Open Source Mesh Avatar for Virtual Worlds
+# Ruth2 - Open Source Mesh Avatar for Virtual Worlds
 
 Ruth2 is a low-poly mesh body specifically designed for OpenSimulator. It is built to use standard Second Life(TM) UV maps using a scratch-built open source mesh by Shin Ingen, Ada Radius and other contributors from the OpenSimulator Community.
 
@@ -30,7 +30,7 @@ This is the normal distribution box and is designed so that once unpacked its co
 * Initial skin, shape, basic eyes, basic hair, and basic hair tattoo
 * Basic underwear
 
-##Ruth2 v4 - Mesh Avatar - Business
+## Ruth2 v4 - Mesh Avatar - Business
 
 A special version of Ruth2 v4 with smoother body shape. This is the normal Business-friendly distribution box and is designed so that once unpacked its contents can be "worn" and then adjusted to a user's needs.
 * !README, !LICENSE and !CHANGES
