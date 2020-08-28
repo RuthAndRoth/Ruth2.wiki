@@ -221,15 +221,15 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life content and i
 
 ### OpenSim (OSGrid) Other Textures
 
-    * 4x4alpha d350575d-4ff6-4c57-b8be-a754e1f3b3bd
-    * 4x4white 7aa8a1f6-b1d1-4395-a335-f4ac58c37381
-    * Eyelashes01 41ed17a7-5d55-4368-98f4-4f192c11b30f
-    * Eyelashes02 931f0388-84d7-43be-8dd8-4b847c13ce62
-    * Eyelashes03 cdaad651-06a3-4e36-b02b-420d9470bfe7
-    * Hair Base Brunette e038325a-03a6-4efd-816c-fc49c3a65523
+    * 4x4alpha               d350575d-4ff6-4c57-b8be-a754e1f3b3bd
+    * 4x4white               7aa8a1f6-b1d1-4395-a335-f4ac58c37381
+    * Eyelashes01            41ed17a7-5d55-4368-98f4-4f192c11b30f
+    * Eyelashes02            931f0388-84d7-43be-8dd8-4b847c13ce62
+    * Eyelashes03            cdaad651-06a3-4e36-b02b-420d9470bfe7
+    * Hair Base Brunette     e038325a-03a6-4efd-816c-fc49c3a65523
     * Hair Base Light Blonde 95c60f47-b078-44c4-a2a3-27bad68dee19
-    * Hair Base Light Brown 8e0d6fd2-4467-4d24-b7af-a7c3bd9505ec
-    * Hair Base Dark Brown 65715497-4f17-4f2b-ad2a-db46499d7f46
+    * Hair Base Light Brown  8e0d6fd2-4467-4d24-b7af-a7c3bd9505ec
+    * Hair Base Dark Brown   65715497-4f17-4f2b-ad2a-db46499d7f46
 
 ***
 ##Second Life
@@ -459,12 +459,12 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life content and i
 
 ### Second Life Agni Grid Other Textures
 
-     * 4x4alpha 7ff84540-3ac4-7366-352a-cf19e3219f88
-     * 4x4white fe95e9e7-88bc-6789-af93-cd52a3f99040
-     * Eyelashes01 a63598d2-3da7-98e7-fcde-c1d0f8d74b82
-     * Eyelashes02 43433f05-6431-4392-739d-c02886c6f000
-     * Eyelashes03 a6140a1e-a622-55ec-3017-a599fa37f3b6
-     * Hair Base Brunette 0cb78e93-e6ff-2f0f-d6d3-c769772bbb0a
-     * Hair Base Dark Brown 01a8e0a1-e1f5-2a97-ab3c-8b1c531d77f9
-     * Hair Base Light Blonde 9d47b801-c2e6-8c88-4656-ac49ff906513
-     * Hair Base Light Brown ab5b376b-1e0b-df3c-ec13-d9f83a77b81c
+     * 4x4alpha                 7ff84540-3ac4-7366-352a-cf19e3219f88
+     * 4x4white                 fe95e9e7-88bc-6789-af93-cd52a3f99040
+     * Eyelashes01              a63598d2-3da7-98e7-fcde-c1d0f8d74b82
+     * Eyelashes02              43433f05-6431-4392-739d-c02886c6f000
+     * Eyelashes03              a6140a1e-a622-55ec-3017-a599fa37f3b6
+     * Hair Base Brunette       0cb78e93-e6ff-2f0f-d6d3-c769772bbb0a
+     * Hair Base Dark Brown     01a8e0a1-e1f5-2a97-ab3c-8b1c531d77f9
+     * Hair Base Light Blonde   9d47b801-c2e6-8c88-4656-ac49ff906513
+     * Hair Base Light Brown    ab5b376b-1e0b-df3c-ec13-d9f83a77b81c
