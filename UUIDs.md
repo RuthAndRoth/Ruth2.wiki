@@ -27,30 +27,30 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life content and i
 
 ### OSGrid Eyes
 
-     Ada Radius Aqua
-     [eyes1]
-     eyes=888159d1-9a76-428b-8bd4-09bbe839ad4d
-     thumbnail=a249e37c-9fcd-4db6-858d-d76ed58f5666
+    Ada Radius Aqua
+    [eyes1]
+    eyes=888159d1-9a76-428b-8bd4-09bbe839ad4d
+    thumbnail=a249e37c-9fcd-4db6-858d-d76ed58f5666
 
-     Ada Radius Green
-     [eyes2]
-     eyes=998384dd-1355-4c1e-8922-786cd8ac4f27
-     thumbnail=e01740d9-4d10-4805-afcc-a46730affcd8
+    Ada Radius Green
+    [eyes2]
+    eyes=998384dd-1355-4c1e-8922-786cd8ac4f27
+    thumbnail=e01740d9-4d10-4805-afcc-a46730affcd8
 
-     Ada Radius Indigo
-     [eyes3]
-     eyes=5e449887-e7db-43ae-96b9-f6eff575063e
-     thumbnail=fc8d8e1b-0678-4eb0-b649-e7f359da5488
+    Ada Radius Indigo
+    [eyes3]
+    eyes=5e449887-e7db-43ae-96b9-f6eff575063e
+    thumbnail=fc8d8e1b-0678-4eb0-b649-e7f359da5488
 
-     Ada Radius Gray
-     [eyes4]
-     eyes=3bcab2c3-f2db-4a49-8d75-fe5d12191f4e
-     thumbnail=6150ef20-ede4-44e2-9f7e-74ea4f9b77c6
+    Ada Radius Gray
+    [eyes4]
+    eyes=3bcab2c3-f2db-4a49-8d75-fe5d12191f4e
+    thumbnail=6150ef20-ede4-44e2-9f7e-74ea4f9b77c6
 
-     Ada Radius Black
-     [eyes5]
-     eyes=3f9e2555-7d39-4b00-86c5-ba9f717d0552
-     thumbnail=0c5bcc87-1cce-433e-b26e-5bf700bb08a0
+    Ada Radius Black
+    [eyes5]
+    eyes=3f9e2555-7d39-4b00-86c5-ba9f717d0552
+    thumbnail=0c5bcc87-1cce-433e-b26e-5bf700bb08a0
 
 ### OSGrid Other Textures
 
@@ -92,30 +92,30 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life content and i
 
 ### Second Life Agni Grid Eyes
 
-     Ada Radius aqua
-     [eyes1]
-     eyes=e4b29c0c-c00a-6cdc-d557-79aef0b563de
-     thumbnail=45ef2921-534d-a670-f039-d2d1ea55567d
+    Ada Radius aqua
+    [eyes1]
+    eyes=e4b29c0c-c00a-6cdc-d557-79aef0b563de
+    thumbnail=45ef2921-534d-a670-f039-d2d1ea55567d
 
-     Ada Radius green
-     [eyes2]
-     eyes=c3db71c8-7411-1709-749b-bae32e84f20e
-     thumbnail=0ec202da-b9bc-ae23-a126-1b2533186295
+    Ada Radius green
+    [eyes2]
+    eyes=c3db71c8-7411-1709-749b-bae32e84f20e
+    thumbnail=0ec202da-b9bc-ae23-a126-1b2533186295
 
-     Ada Radius indigo
-     [eyes3]
-     eyes=d45db142-d9aa-f977-7dae-4828410c2c81
-     thumbnail=8b83166f-f1db-f97a-7ffb-fa724cff3af3
+    Ada Radius indigo
+    [eyes3]
+    eyes=d45db142-d9aa-f977-7dae-4828410c2c81
+    thumbnail=8b83166f-f1db-f97a-7ffb-fa724cff3af3
 
-     Ada Radius gray
-     [eyes4]
-     eyes=43909204-1c34-59eb-69c9-d13359518117
-     thumbnail=00ec701d-44ed-43a5-04bb-39b1963ac208
+    Ada Radius gray
+    [eyes4]
+    eyes=43909204-1c34-59eb-69c9-d13359518117
+    thumbnail=00ec701d-44ed-43a5-04bb-39b1963ac208
 
-     Ada Radius black
-     [eyes5]
-     eyes=affba257-601d-336f-d607-41427fbb4405
-     thumbnail=ee8cd869-2e49-3424-76d7-46fc6040bdd5
+    Ada Radius black
+    [eyes5]
+    eyes=affba257-601d-336f-d607-41427fbb4405
+    thumbnail=ee8cd869-2e49-3424-76d7-46fc6040bdd5
 
 ### Second Life Agni Grid Other Textures
 
