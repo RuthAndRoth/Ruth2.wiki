@@ -4,6 +4,153 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life content and i
 
 ### OSGrid Skins
 
+    # -------------------------------------------------
+    # Skins - Eloh Eliot Starlight with Ada Radius Mods
+    # https://github.com/RuthAndRoth/Skins/tree/master/Eloh%20Eliot/Eloh%20Eliot-Starlight
+
+    # Eloh_Eliot_Starlight_Light
+    [skinx]
+    head=0f7490d9-6b9d-428e-9dc4-2d77046b04a5
+    upper=ff70fd91-2b07-46f2-bc97-3d791f863502
+    lower=d476b3c7-bc91-4523-b51c-98405a5b1354
+    thumbnail=f66797a6-b13f-42a7-b2fc-74ce74aefe9b
+
+    # Eloh_Eliot_Starlight_Medium
+    [skinx]
+    head=3b67e34a-2ff0-40df-9991-a78c40c07f07
+    Upper=3504166e-81e0-4c2b-aef4-3b5176f7d50d
+    lower=b4cdea48-b45f-4ad2-ad04-1da10d7072f7
+    thumbnail=37654681-35a9-44b2-8850-42cd20d781db
+
+    # Eloh_Eliot_Starlight_Dark
+    [skinx]
+    head=2d199676-e553-4a7b-803f-567d33352abe
+    upper=eea3e964-2afb-4b0e-a5ef-a081760eda05
+    Lower=85b2df35-7313-4107-9bd5-6cbeb9230a0d
+    thumbnail=1f8165a9-d0d4-4587-8428-999b498b89ab
+
+    # Eloh_Eliot_Starlight_Darker
+    [skinx]
+    head=c7acf3dc-4c39-4ee2-a096-18222ecea86c
+    upper=e277eb54-7b40-454d-9434-f11143142d2d
+    lower=2df1a1e2-f733-4a85-91b5-0568658b5f91
+    thumbnail=eaa381a3-ac7d-4e28-9d8b-fcd21d51204e
+
+    # Eloh_Eliot_Starlight_Light_G-rated
+    [skinx]
+    head=0f7490d9-6b9d-428e-9dc4-2d77046b04a5
+    upper=d07b046d-0be9-4268-aa90-918617b2d307
+    lower=5a290688-caf9-46c6-9de0-1aedf3da3f50
+    thumbnail=d34816a2-0b92-401f-be41-d4162f91d932
+    # thumbnail=f66797a6-b13f-42a7-b2fc-74ce74aefe9b (alt with no green flash)
+
+    # Eloh_Eliot_Starlight_Medium_G-rated
+    [skinx]
+    head=3b67e34a-2ff0-40df-9991-a78c40c07f07
+    upper=1e139d47-416d-4758-94e0-46b67d482f2a
+    lower=c3895b9b-4c8a-41df-8cca-c00156ee8c42
+    thumbnail=81ac40dc-5093-40cb-ac62-32e902c3178f
+    # thumbnail=37654681-35a9-44b2-8850-42cd20d781db (alt with no green flash)
+
+    # Eloh_Eliot_Starlight_Dark_G-rated
+    [skinx]
+    head 2d199676-e553-4a7b-803f-567d33352abe
+    upper b5f76a7c-dba2-4dee-8766-6c42915e59d6
+    lower d3357a93-edf3-49b1-811e-25dbb5fa549b
+    thumbnail=2f12d574-c12e-4f1f-ac4f-3d4f95ff2d57 (green flash)
+    # thumbnail=1f8165a9-d0d4-4587-8428-999b498b89ab (alt with no green flash)
+
+    # Eloh_Eliot_Starlight_Darker_G-rated
+    # head, upper and lower not available
+    # thumbnail=9fac8b15-9a94-4d78-9c39-a3cc7ee2f124
+
+    # -------------------------------------------------
+    # U4U Skins from Ruth2 v3 HUD
+    # https://github.com/RuthAndRoth/Skins/tree/master/Ingen-Lab/F-Ruth-2.0-HUD-Skins
+
+    # U4U Skin from Ruth2 v3 HUD Slot 1
+    [skinx]
+    head=626abd63-4aa8-434b-b9ab-7ad3b8a71482
+    upper=0d9956c0-98f5-4914-984b-382644ee502d
+    lower=24cdde95-4afd-4bfa-b172-a09b2ec71281
+    thumbnail=3a6359e1-d4e2-4132-884e-74e144e2ded7
+
+    # U4U Skin from Ruth2 v3 HUD Slot 5
+    [skinx]
+    head=30259672-69ac-477a-b0c9-dccca78c20d1
+    upper=6aade859-4f2d-4d1f-b98d-929e8f5c0fe0
+    lower=74600efc-af08-42de-a121-d712a51b1386 
+    thumbnail=00ac60ef-43a0-4f59-9ca6-b364f0b64886
+
+    # -------------------------------------------------
+    #Linda Kellie Skins
+    # https://github.com/RuthAndRoth/Skins/tree/master/Linda%20Kellie
+
+    # Linda Kellie Female 1 Normal
+    [skinx]
+    head=7c3c318d-2d83-4d96-8b60-3d5fe4cf02e5
+    upper=5a2121f4-aece-4b7f-9bd0-c5ea9ba8a058
+    lower=a047f34a-35d8-4cb9-a0d8-8a4719b52140
+    thumbnail=b7103aab-69f4-4f79-9541-df19d3230d68
+
+    # Linda Kellie Female 1 Business
+    [skinx]
+    head=7c3c318d-2d83-4d96-8b60-3d5fe4cf02e5
+    upper=70c8313f-bab7-4515-8df1-970fe5fefe38
+    lower=96da7a88-3678-46a5-a6f0-ebbb6a61a108
+    thumbnail=d4e31122-0157-4da0-9bcd-5f673547f22e
+
+    # Linda Kellie Professional Lady 1b
+    [skinx]
+    head=91398058-8f69-4676-9bf3-14b10463adc5
+    upper=396e4252-794e-4a45-b7b9-f1af05226f38
+    lower=1269652d-2f10-4776-910c-672cf7b8d31a
+    thumbnail=740f3b0a-78ee-4544-aba4-eff8404f3e28
+
+    # -------------------------------------------------
+    # Robin Wood Sylvia Skins
+    # https://github.com/RuthAndRoth/Skins/tree/master/Robin%20Wood
+
+    # Robin Wood Sylvia Vanilla
+    [skinx]
+    head=87d31d31-6afd-42f9-b25d-5492d3d3deb6
+    upper=60b4e794-b1c1-4432-9323-12e15f1cf1fe
+    lower=2ff5fc39-a5ce-434f-ad6b-9e8540d0edf7
+    thumbnail=87d31d31-6afd-42f9-b25d-5492d3d3deb6
+
+    # Robin Wood Sylvia Peach Licorice
+    [skinx]
+    head=02f98e33-ca7a-4622-95dc-ec5c6a287e79
+    upper=88f71218-7da6-4eec-9686-5516ec6872db
+    lower=62058284-0e7c-46a7-b9ec-003ddf825609
+    thumbnail=02f98e33-ca7a-4622-95dc-ec5c6a287e79
+
+    # Robin Wood Sylvia Truffle Licorice
+    [skinx]
+    head=a004c538-ec32-4830-819c-3401bf3a047d
+    upper=597d1b95-5b5b-4c65-a805-a8260cefbc7c
+    lower=0f862e0d-29bc-40fb-b309-36419d93b3b1
+    thumbnail=a004c538-ec32-4830-819c-3401bf3a047d
+
+    # -------------------------------------------------
+    # Chip Midnight - CMFF Template
+    # https://github.com/RuthAndRoth/Reference/tree/master/CMFF%20Templates
+
+    [skinx]
+    head=08f57720-2b0f-4812-85d3-44575da48ff6
+    upper=16b78e85-c6b5-4b81-b62e-9ec59e5a6995
+    lower=81af005e-8e09-4bc5-b1fd-3a5f26144b90
+    thumbnail=94acc967-abc6-40cc-9cf3-a0d34f07d5e2
+
+    #
+    [skinx]
+    head=
+    upper=
+    lower=
+    thumbnail=
+
+### OSGrid Skins - PREVIOUS - DO NOT USE
+
      * LK Female 1 Head e0462212-bd66-49e0-ba37-ac495c365ad4
      * LK Female 1 Upper d6bcf01c-1f78-4060-9415-38966627835f
      * LK Female 1 Upper Business 70c8313f-bab7-4515-8df1-970fe5fefe38
@@ -26,6 +173,9 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life content and i
      * Ruth2 v3 HUD 5 U4U Lower 74600efc-af08-42de-a121-d712a51b1386
 
 ### OSGrid Eyes
+
+    # Ada Radius Eye textures
+    # https://github.com/RuthAndRoth/Skins/tree/master/Ada%20Radius/Unisex%20Eyes
 
     # Ada Radius Aqua
     [eyes1]
@@ -69,6 +219,159 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life content and i
 
 ### Second Life Agni Grid Skins
 
+    # -------------------------------------------------
+    # Skins - Eloh Eliot Starlight with Ada Radius Mods
+    # https://github.com/RuthAndRoth/Skins/tree/master/Eloh%20Eliot/Eloh%20Eliot-Starlight
+
+    # Eloh_Eliot_Starlight_Light
+    [skinx]
+    head=
+    upper=
+    lower=
+    thumbnail=
+
+    # Eloh_Eliot_Starlight_Medium
+    [skinx]
+    head=
+    Upper=
+    lower=
+    thumbnail=
+
+    # Eloh_Eliot_Starlight_Dark
+    [skinx]
+    head=
+    upper=
+    Lower=
+    thumbnail=
+
+    # Eloh_Eliot_Starlight_Darker
+    [skinx]
+    head=
+    upper=
+    lower=
+    thumbnail=
+
+    # Eloh_Eliot_Starlight_Light_G-rated
+    [skinx]
+    head=
+    upper=
+    lower=
+    thumbnail=
+    # thumbnail= (alt with no green flash)
+
+    # Eloh_Eliot_Starlight_Medium_G-rated
+    [skinx]
+    head=
+    upper=
+    lower=
+    thumbnail=
+    # thumbnail= (alt with no green flash)
+
+    # Eloh_Eliot_Starlight_Dark_G-rated
+    [skinx]
+    head=
+    upper=
+    lower=
+    thumbnail= (green flash)
+    # thumbnail= (alt with no green flash)
+
+    # Eloh_Eliot_Starlight_Darker_G-rated
+    # head, upper and lower not available
+    # thumbnail=
+
+    # -------------------------------------------------
+    # U4U Skins from Ruth2 v3 HUD
+    # https://github.com/RuthAndRoth/Skins/tree/master/Ingen-Lab/F-Ruth-2.0-HUD-Skins
+
+    # U4U Skin from Ruth2 v3 HUD Slot 1
+    [skinx]
+    head=7d0a9a3a-5c84-44e9-eabd-525ac4c58364
+    upper=b79cecaa-ea44-2773-9a57-90633c08f6d1
+    lower=c1c28dc4-4fc9-f8fa-4d8a-60cdfcb81405
+    thumbnail=7d0a9a3a-5c84-44e9-eabd-525ac4c58364
+
+    # U4U Skin from Ruth2 v3 HUD Slot 5
+    [skinx]
+    head=07d2c741-0829-27d0-982b-ac103349137a
+    upper=518063b1-4d33-06a2-ea56-02a2ab479052
+    lower=ea946000-0155-da2b-1a58-38b53c0f2aa5
+    thumbnail=
+
+    # -------------------------------------------------
+    #Linda Kellie Skins
+    # https://github.com/RuthAndRoth/Skins/tree/master/Linda%20Kellie
+
+    # Linda Kellie Female 1 Normal
+    [skinx]
+    head=42e763c0-ae0a-1204-24a8-73595f96b59b
+    upper=a02169a3-739c-1176-7c37-25602e160620
+    lower=7e34a173-1045-98b0-2eb9-305b118b3b6a
+    thumbnail=42e763c0-ae0a-1204-24a8-73595f96b59b
+
+    # Linda Kellie Female 1 Business
+    [skinx]
+    head=42e763c0-ae0a-1204-24a8-73595f96b59b
+    upper=34d6bb02-53bd-a329-f319-13afd28b81b1
+    lower=63b32f03-ef12-4547-c0e5-717e75f4c950
+    thumbnail=42e763c0-ae0a-1204-24a8-73595f96b59b
+
+    # Linda Kellie Professional Lady 1a
+    [skinx]
+    head=9bf8540a-4376-9f70-f2ba-204580f46cc3
+    upper=b1fcb0c5-4272-f027-d82b-70e7d049104a
+    lower=09193426-f719-3479-c2bc-b5edd4f28d47
+    thumbnail=9bf8540a-4376-9f70-f2ba-204580f46cc3
+
+    # Linda Kellie Professional Lady 1b
+    [skinx]
+    head=e84e0582-0162-1437-18c9-11d13697438a
+    upper=6f08e779-f299-bcf2-95a8-631661a9c145
+    lower=04374899-7396-684b-ccfe-51f55b5432f2
+    thumbnail=e84e0582-0162-1437-18c9-11d13697438a
+
+    # -------------------------------------------------
+    # Robin Wood Sylvia Skins
+    # https://github.com/RuthAndRoth/Skins/tree/master/Robin%20Wood
+
+    # Robin Wood Sylvia Vanilla Licorice
+    [skinx]
+    head=333404ef-d7ad-7747-a13f-48e5e36bcc41
+    upper=4a44fbab-fbaf-5660-41a3-941d6a482dee
+    lower=ba722c2a-06cb-c793-0e24-856aafdb7eb4
+    thumbnail=333404ef-d7ad-7747-a13f-48e5e36bcc41
+
+    # Robin Wood Sylvia Peach Licorice
+    [skinx]
+    head=75b49dde-e74a-fb2e-c83c-a7e746801d06
+    upper=65752fa4-375b-1b32-e259-bc2e6835ddf9
+    lower=da64384e-b84a-d33f-bc23-6d7892c34ad6
+    thumbnail=75b49dde-e74a-fb2e-c83c-a7e746801d06
+
+    # Robin Wood Sylvia Truffle Licorice
+    [skinx]
+    head=275ea342-b40a-48d5-e3e8-71d132a98d90
+    upper=4db5ea5f-bb20-8b9e-0f36-976b49d6a4a2
+    lower=97537b4a-49fc-8581-1483-d135b9700620
+    thumbnail=275ea342-b40a-48d5-e3e8-71d132a98d90
+
+    # -------------------------------------------------
+    # Chip Midnight - CMFF Template
+    # https://github.com/RuthAndRoth/Reference/tree/master/CMFF%20Templates
+    [skinx]
+    head=0585d463-b6e4-2c6c-46a3-19aa9c512a3c
+    upper=fb9bbbc9-dadf-026f-bf87-7937ec470f5d
+    lower=4f0aa9d0-1591-fd43-bae3-7e11a6c9c45d
+    thumbnail=0585d463-b6e4-2c6c-46a3-19aa9c512a3c
+
+    #
+    [skinx]
+    head=
+    upper=
+    lower=
+    thumbnail=
+
+### Second Life Agni Grid Skins - PREVIOUS DO NOT USE
+
      * LK Female 1 Head 42e763c0-ae0a-1204-24a8-73595f96b59b
      * LK Female 1 Upper dde28e90-811d-b2c7-5ce9-7cbccb269892
      * LK Female 1 Upper Business 34d6bb02-53bd-a329-f319-13afd28b81b1
@@ -91,6 +394,9 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life content and i
      * Ruth2 v3 HUD 5 U4U Lower ea946000-0155-da2b-1a58-38b53c0f2aa5
 
 ### Second Life Agni Grid Eyes
+
+    # Ada Radius Eye textures
+    # https://github.com/RuthAndRoth/Skins/tree/master/Ada%20Radius/Unisex%20Eyes
 
     # Ada Radius aqua
     [eyes1]
