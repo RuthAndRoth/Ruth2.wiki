@@ -86,7 +86,7 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life content and i
     #Linda Kellie Skins
     # https://github.com/RuthAndRoth/Skins/tree/master/Linda%20Kellie
 
-    # Linda Kellie Female 1 Normal
+    # Linda Kellie Female 1 Natural
     [skinx]
     head=7c3c318d-2d83-4d96-8b60-3d5fe4cf02e5
     upper=5a2121f4-aece-4b7f-9bd0-c5ea9ba8a058
@@ -295,7 +295,7 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life content and i
     #Linda Kellie Skins
     # https://github.com/RuthAndRoth/Skins/tree/master/Linda%20Kellie
 
-    # Linda Kellie Female 1 Normal
+    # Linda Kellie Female 1 Natural
     [skinx]
     head=42e763c0-ae0a-1204-24a8-73595f96b59b
     upper=a02169a3-739c-1176-7c37-25602e160620
