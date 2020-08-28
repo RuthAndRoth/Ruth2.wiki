@@ -71,66 +71,6 @@ For the fashionistas you may wish to try using Bakes on Mesh (BoM) skin textures
 
 See [[HUD Assembly and Scripting]]
 
-## UUIDs of Shared Skin and Other Textures
+## UUIDs of Skin and Textures
 
-UUIDs of already uploaded skin textures for OSGrid and Second Life and included in the Resources box and in the OpenSim Inventory Archive (IAR) are given below. Sharing use of these and taking a copies to other grids rather than uploading fresh copies can improve efficiency for everyone. 
-
-### OSGrid
-
-     * 4x4alpha d350575d-4ff6-4c57-b8be-a754e1f3b3bd
-     * 4x4white 7aa8a1f6-b1d1-4395-a335-f4ac58c37381
-     * Eyelashes01 41ed17a7-5d55-4368-98f4-4f192c11b30f
-     * Eyelashes02 931f0388-84d7-43be-8dd8-4b847c13ce62
-     * Eyelashes03 cdaad651-06a3-4e36-b02b-420d9470bfe7
-     * LK Female 1 Head e0462212-bd66-49e0-ba37-ac495c365ad4
-     * LK Female 1 Upper d6bcf01c-1f78-4060-9415-38966627835f
-     * LK Female 1 Upper Business 70c8313f-bab7-4515-8df1-970fe5fefe38
-     * LK Female 1 Lower Normal a047f34a-35d8-4cb9-a0d8-8a4719b52140
-     * LK Female 1 Lower Business 96da7a88-3678-46a5-a6f0-ebbb6a61a108
-     * LK Female 1 Lower Extra Bushy 8b360686-e236-4d06-871a-ed0136f9714e
-     * LK Female 1 Lower Landing Strip 5a2121f4-aece-4b7f-9bd0-c5ea9ba8a058
-     * LK Female 1 Lower Shaved 6dcd2b78-050d-4fb6-a639-89366dcabadf
-     * LK Professional Lady 1b Head 740f3b0a-78ee-4544-aba4-eff8404f3e28
-     * LK Professional Lady 1b Upper 21f19eaa-ca57-4e2d-9fc2-f09c8e2a89e0
-     * LK Professional Lady 1b Lower eff483cd-153f-4b60-aff9-0e4b2ffeea72
-     * Ruth2 v3 HUD 1 U4U Head  a638c4f4-b5f4-49b3-919b-38abfc6b97f2
-     * Ruth2 v3 HUD 1 U4U Upper 0d9956c0-98f5-4914-984b-382644ee502d
-     * Ruth2 v3 HUD 1 U4U Lower 24cdde95-4afd-4bfa-b172-a09b2ec71281
-     * Ruth2 v3 HUD 4 EE Head  28563855-f964-4667-ab95-7498fa2e60d7
-     * Ruth2 v3 HUD 4 EE Upper 741b7ddc-3e2e-466e-838f-3fa1a9556167
-     * Ruth2 v3 HUD 4 EE Lower 90464663-4767-4e8a-88fc-dd4a758a7aa8
-     * Ruth2 v3 HUD 5 U4U Head  cfd192c3-6cb2-4488-9a09-2c97a1e089b2
-     * Ruth2 v3 HUD 5 U4U Upper 6aade859-4f2d-4d1f-b98d-929e8f5c0fe0
-     * Ruth2 v3 HUD 5 U4U Lower 74600efc-af08-42de-a121-d712a51b1386
-     * Hair Base Light Blonde 95c60f47-b078-44c4-a2a3-27bad68dee19
-     * Hair Base Light Brown 8e0d6fd2-4467-4d24-b7af-a7c3bd9505ec
-
-### Second Life
-
-     * 4x4alpha 7ff84540-3ac4-7366-352a-cf19e3219f88
-     * 4x4white fe95e9e7-88bc-6789-af93-cd52a3f99040
-     * Eyelashes01 a63598d2-3da7-98e7-fcde-c1d0f8d74b82
-     * Eyelashes02 43433f05-6431-4392-739d-c02886c6f000
-     * Eyelashes03 a6140a1e-a622-55ec-3017-a599fa37f3b6
-     * LK Female 1 Head 42e763c0-ae0a-1204-24a8-73595f96b59b
-     * LK Female 1 Upper dde28e90-811d-b2c7-5ce9-7cbccb269892
-     * LK Female 1 Upper Business 34d6bb02-53bd-a329-f319-13afd28b81b1
-     * LK Female 1 Lower Normal 7e34a173-1045-98b0-2eb9-305b118b3b6a
-     * LK Female 1 Lower Business 63b32f03-ef12-4547-c0e5-717e75f4c950
-     * LK Female 1 Lower Extra Bushy e8ee0f0b-e8f5-5b8b-1287-89a0371f9290
-     * LK Female 1 Lower Landing Strip a02169a3-739c-1176-7c37-25602e160620
-     * LK Female 1 Lower Shaved 689d8a22-d9b3-1aba-c258-9409337ac3fb
-     * LK Professional Lady 1b Head e84e0582-0162-1437-18c9-11d13697438a
-     * LK Professional Lady 1b Upper 04374899-7396-684b-ccfe-51f55b5432f2
-     * LK Professional Lady 1b Lower 6f08e779-f299-bcf2-95a8-631661a9c145
-     * Ruth2 v3 HUD 1 U4U Head  7d0a9a3a-5c84-44e9-eabd-525ac4c58364
-     * Ruth2 v3 HUD 1 U4U Upper b79cecaa-ea44-2773-9a57-90633c08f6d1
-     * Ruth2 v3 HUD 1 U4U Lower c1c28dc4-4fc9-f8fa-4d8a-60cdfcb81405
-     * Ruth2 v3 HUD 4 EE Head  b4134824-9cd1-335c-912a-5222e11a115a
-     * Ruth2 v3 HUD 4 EE Upper 600049fd-9781-4914-641b-eb2ba51d3151
-     * Ruth2 v3 HUD 4 EE Lower b8dd42a1-d5c6-0ea7-5965-5a64e0426f84
-     * Ruth2 v3 HUD 5 U4U Head  07d2c741-0829-27d0-982b-ac103349137a
-     * Ruth2 v3 HUD 5 U4U Upper 518063b1-4d33-06a2-ea56-02a2ab479052
-     * Ruth2 v3 HUD 5 U4U Lower ea946000-0155-da2b-1a58-38b53c0f2aa5
-     * Hair Base Light Blonde 9d47b801-c2e6-8c88-4656-ac49ff906513
-     * Hair Base Light Brown ab5b376b-1e0b-df3c-ec13-d9f83a77b81c
+UUIDs of already uploaded skin textures for OSGrid and Second Life content and in the OpenSim Inventory Archive (IAR) are given here ([[UUIDs]]). Sharing use of these and taking a copies to other grids rather than uploading fresh copies can improve efficiency for everyone. 
