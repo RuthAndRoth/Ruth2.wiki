@@ -1,8 +1,8 @@
 UUIDs of already uploaded skin textures for OSGrid and Second Life content and in the OpenSim Inventory Archive (IAR) are given below. Sharing use of these and taking a copies to other grids rather than uploading fresh copies can improve efficiency for everyone.
 
-## OSGrid
+## OpenSim (OSGrid)
 
-### OSGrid Skins
+### OpenSim (OSGrid) Skins
 
     # -------------------------------------------------
     # Skins - Eloh Eliot Starlight with Ada Radius Mods
@@ -149,7 +149,7 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life content and i
     lower=
     thumbnail=
 
-### OSGrid Skins - PREVIOUS - DO NOT USE
+### OpenSim (OSGrid) Skins - PREVIOUS - DO NOT USE
 
      * LK Female 1 Head e0462212-bd66-49e0-ba37-ac495c365ad4
      * LK Female 1 Upper d6bcf01c-1f78-4060-9415-38966627835f
@@ -172,7 +172,7 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life content and i
      * Ruth2 v3 HUD 5 U4U Upper 6aade859-4f2d-4d1f-b98d-929e8f5c0fe0
      * Ruth2 v3 HUD 5 U4U Lower 74600efc-af08-42de-a121-d712a51b1386
 
-### OSGrid Eyes
+### OpenSim (OSGrid) Eyes
 
     # Ada Radius Eye textures
     # https://github.com/RuthAndRoth/Skins/tree/master/Ada%20Radius/Unisex%20Eyes
@@ -202,17 +202,34 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life content and i
     eyes=3f9e2555-7d39-4b00-86c5-ba9f717d0552
     thumbnail=0c5bcc87-1cce-433e-b26e-5bf700bb08a0
 
-### OSGrid Other Textures
+### OpenSim (OSGrid) Skin Tones
 
-     * 4x4alpha d350575d-4ff6-4c57-b8be-a754e1f3b3bd
-     * 4x4white 7aa8a1f6-b1d1-4395-a335-f4ac58c37381
-     * Eyelashes01 41ed17a7-5d55-4368-98f4-4f192c11b30f
-     * Eyelashes02 931f0388-84d7-43be-8dd8-4b847c13ce62
-     * Eyelashes03 cdaad651-06a3-4e36-b02b-420d9470bfe7
-     * Hair Base Brunette e038325a-03a6-4efd-816c-fc49c3a65523
-     * Hair Base Light Blonde 95c60f47-b078-44c4-a2a3-27bad68dee19
-     * Hair Base Light Brown 8e0d6fd2-4467-4d24-b7af-a7c3bd9505ec
-     * Hair Base Dark Brown 65715497-4f17-4f2b-ad2a-db46499d7f46
+    * 4x4skin-c58c85  24bd3170-cb02-43f6-ac39-240d1eaec04c
+    * 4x4skin-ecbcb4  25fdd622-f40b-4e19-bb10-c457fec9b4fe
+    * 4x4skin-d1a3a4  6239ebc7-fe3d-4a50-9931-33f04765b73c
+    * 4x4skin-a1665e  55264ee2-e096-41b7-84cf-0a19468642df
+    * 4x4skin-503335  ed819a00-528d-4f37-b698-e717e1269b2c
+    * 4x4skin-592f2a  6f22d069-3a9a-41fd-abab-af71565372a8
+
+    * 4x4skin-a47356-lk-female-1              a2f787e0-ce5b-4299-8640-0eaa33745663
+    * 4x4skin-ca7d5a-lk-professional-lady-1b  4c699e5f-3a37-4518-a9aa-940f7c34df03
+
+### OpenSim (OSGrid) Nail Tints
+
+    * 4x4-nail-tint-e8e3de-cream              765616fd-cd78-4046-85b4-224d7f820af1
+    * 4x4-nail-tint-ece0dc-pink               891ac0fc-d607-4e09-8593-f74bba577088
+
+### OpenSim (OSGrid) Other Textures
+
+    * 4x4alpha d350575d-4ff6-4c57-b8be-a754e1f3b3bd
+    * 4x4white 7aa8a1f6-b1d1-4395-a335-f4ac58c37381
+    * Eyelashes01 41ed17a7-5d55-4368-98f4-4f192c11b30f
+    * Eyelashes02 931f0388-84d7-43be-8dd8-4b847c13ce62
+    * Eyelashes03 cdaad651-06a3-4e36-b02b-420d9470bfe7
+    * Hair Base Brunette e038325a-03a6-4efd-816c-fc49c3a65523
+    * Hair Base Light Blonde 95c60f47-b078-44c4-a2a3-27bad68dee19
+    * Hair Base Light Brown 8e0d6fd2-4467-4d24-b7af-a7c3bd9505ec
+    * Hair Base Dark Brown 65715497-4f17-4f2b-ad2a-db46499d7f46
 
 ***
 ##Second Life
@@ -422,6 +439,23 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life content and i
     [eyes5]
     eyes=affba257-601d-336f-d607-41427fbb4405
     thumbnail=ee8cd869-2e49-3424-76d7-46fc6040bdd5
+
+### Second Life Agni Grid Skin Tones
+
+    * 4x4skin-c58c85   dba00fe3-6f80-42b6-85de-aeab192aa077
+    * 4x4skin-ecbcb4   d6e93ca1-275c-4d9d-91e2-390da7e0bcc5
+    * 4x4skin-d1a3a4   f7f6ef38-ce98-24c3-dbff-23ac5a2cb801
+    * 4x4skin-a1665e   3e395b75-f4db-83b5-48ed-15255358570c
+    * 4x4skin-503335   00b662c2-d264-baf2-a8f2-f0c0a3fc6358
+    * 4x4skin-592f2a   4d4d9799-8fa6-77d4-dd0e-62bfbbf2c7b0
+
+    * 4x4skin-a47356-lk-female-1              51bd1e7d-9544-c3ab-1a6c-a209c8f8d967
+    * 4x4skin-ca7d5a-lk-professional-lady-1b  34c95ddb-69aa-6d1a-f4f5-d9b5142d8681
+
+### Second Life Agni Grid Nail Tints
+
+    * 4x4-nail-tint-e8e3de-cream              8ad1988c-4184-0f47-89a0-91d0c6726102
+    * 4x4-nail-tint-ece0dc-pink               954512b8-7418-0560-369f-39afd3128aa3
 
 ### Second Life Agni Grid Other Textures
 
