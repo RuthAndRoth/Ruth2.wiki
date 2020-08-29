@@ -61,8 +61,12 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life content and i
     # thumbnail=1f8165a9-d0d4-4587-8428-999b498b89ab (alt with no green flash)
 
     # Eloh_Eliot_Starlight_Darker_G-rated
-    # head, upper and lower not available
-    # thumbnail=9fac8b15-9a94-4d78-9c39-a3cc7ee2f124
+    [skinx]
+    head=eaa381a3-ac7d-4e28-9d8b-fcd21d51204e
+    upper=4400025e-a33b-4f1a-aa28-6224acf61870
+    lower=57787937-b83f-4745-a4d5-7c723ad60766
+    thumbnail=9fac8b15-9a94-4d78-9c39-a3cc7ee2f124
+    # thumbnail=eaa381a3-ac7d-4e28-9d8b-fcd21d51204e (alt with no green flash)
 
     # -------------------------------------------------
     # U4U Skins from Ruth2 v3 HUD
