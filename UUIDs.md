@@ -290,14 +290,14 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life content and i
     head=7d0a9a3a-5c84-44e9-eabd-525ac4c58364
     upper=b79cecaa-ea44-2773-9a57-90633c08f6d1
     lower=c1c28dc4-4fc9-f8fa-4d8a-60cdfcb81405
-    thumbnail=7d0a9a3a-5c84-44e9-eabd-525ac4c58364
+    thumbnail=36498a51-aaed-5f9c-32af-17d4f66db5a8
 
     # U4U Skin from Ruth2 v3 HUD Slot 5
     [skinx]
     head=07d2c741-0829-27d0-982b-ac103349137a
     upper=518063b1-4d33-06a2-ea56-02a2ab479052
     lower=ea946000-0155-da2b-1a58-38b53c0f2aa5
-    thumbnail=
+    thumbnail=4f94285c-6b5a-7feb-0f19-8b9f1d7230c6
 
     # -------------------------------------------------
     #Linda Kellie Skins
@@ -308,14 +308,15 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life content and i
     head=42e763c0-ae0a-1204-24a8-73595f96b59b
     upper=a02169a3-739c-1176-7c37-25602e160620
     lower=7e34a173-1045-98b0-2eb9-305b118b3b6a
-    thumbnail=42e763c0-ae0a-1204-24a8-73595f96b59b
+    thumbnail=150c2118-f46b-97d3-60bd-0d0e4b7b2b09
 
     # Linda Kellie Female 1 Business
     [skinx]
     head=42e763c0-ae0a-1204-24a8-73595f96b59b
     upper=34d6bb02-53bd-a329-f319-13afd28b81b1
     lower=63b32f03-ef12-4547-c0e5-717e75f4c950
-    thumbnail=42e763c0-ae0a-1204-24a8-73595f96b59b
+    thumbnail=5133ab1b-8d94-299a-9abc-4e669cf08a0b
+    # thumbnail=150c2118-f46b-97d3-60bd-0d0e4b7b2b09 (alt with no green flash)
 
     # Linda Kellie Professional Lady 1a
     [skinx]
@@ -363,7 +364,7 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life content and i
     head=0585d463-b6e4-2c6c-46a3-19aa9c512a3c
     upper=fb9bbbc9-dadf-026f-bf87-7937ec470f5d
     lower=4f0aa9d0-1591-fd43-bae3-7e11a6c9c45d
-    thumbnail=0585d463-b6e4-2c6c-46a3-19aa9c512a3c
+    thumbnail=1db44a29-b070-7fb6-8f91-9c6851b0eff2
 
     #
     [skinx]
