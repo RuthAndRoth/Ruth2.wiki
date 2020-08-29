@@ -223,59 +223,63 @@ UUIDs of already uploaded skin textures for OSGrid and Second Life content and i
 
     # Eloh_Eliot_Starlight_Light
     [skinx]
-    head=
-    upper=
-    lower=
-    thumbnail=
+    head=b35ced6c-8c9b-11d9-c605-e3e121ce4597
+    upper=48234a93-199b-461d-d81d-90523d021116
+    lower=3770f99c-9285-7151-7579-5d7f6f2fe3d8
+    thumbnail=5811bbc8-a771-3845-d6c5-eb9b8855f148
 
     # Eloh_Eliot_Starlight_Medium
     [skinx]
-    head=
-    Upper=
-    lower=
-    thumbnail=
+    head=c352af74-f6e6-3959-1456-97bdad8415eb
+    upper=1ea86104-27fb-e7a5-1f30-f8ea3b5aacf6
+    lower=5ae31ae4-cb1e-cb14-920d-f427bae83b91
+    thumbnail=262dd1dc-3c35-5c91-fe21-06975bf6ec1e
 
     # Eloh_Eliot_Starlight_Dark
     [skinx]
-    head=
-    upper=
-    Lower=
-    thumbnail=
+    head=d91cfa21-a4ce-b726-e651-bed22df15cd9
+    upper=29fbdab3-65f5-7031-1519-e2e38e915f88
+    lower=90db2aee-6cc9-476b-1f9e-bfebb5ae1ff5
+    thumbnail=caa5f90f-035e-07e8-ea79-08dafa63f273
 
     # Eloh_Eliot_Starlight_Darker
     [skinx]
-    head=
-    upper=
-    lower=
-    thumbnail=
-
+    head=a1db9f11-d9a5-a592-df67-4b2bd3593379
+    upper=e5f319cd-48c5-56ed-cece-9c9dd44b90fa
+    lower=aa0f8546-2701-d99b-ef7c-4e30b751517f
+    thumbnail=7ac8e7d3-f4be-b1de-1b0c-2ce5c31bd212
+   
     # Eloh_Eliot_Starlight_Light_G-rated
     [skinx]
-    head=
-    upper=
-    lower=
-    thumbnail=
-    # thumbnail= (alt with no green flash)
+    head=b35ced6c-8c9b-11d9-c605-e3e121ce4597
+    upper=dbaf8750-c3e0-e334-6972-67d286ecc5c9
+    lower=6b89c52e-35f1-137e-b4f2-5e8f1692d878
+    thumbnail=ef494530-69fb-8c53-3669-792062f518b9
+    # thumbnail=ef494530-69fb-8c53-3669-792062f518b9 (alt with no green flash)
 
     # Eloh_Eliot_Starlight_Medium_G-rated
     [skinx]
-    head=
-    upper=
-    lower=
-    thumbnail=
-    # thumbnail= (alt with no green flash)
+    head=c352af74-f6e6-3959-1456-97bdad8415eb
+    upper=1d7a1fcf-8762-4681-6abc-c4db21612b58
+    lower=bd009416-2bf0-d9b8-0e9f-6bcc776ef7bd
+    thumbnail=718a42ef-afe5-4c2b-9d8f-85bfb400c3cd
+    # thumbnail=262dd1dc-3c35-5c91-fe21-06975bf6ec1e (alt with no green flash)
 
     # Eloh_Eliot_Starlight_Dark_G-rated
     [skinx]
-    head=
-    upper=
-    lower=
-    thumbnail= (green flash)
-    # thumbnail= (alt with no green flash)
+    head=d91cfa21-a4ce-b726-e651-bed22df15cd9
+    upper=527b7990-eb56-8dcd-4c6b-dab50d734dfb
+    lower=97af53d2-2c95-36dc-c408-b1f76140b198
+    thumbnail=c892158e-5ba6-0f1d-2fcc-4ec4489cd3d4
+    # thumbnail=caa5f90f-035e-07e8-ea79-08dafa63f273 (alt with no green flash)
 
     # Eloh_Eliot_Starlight_Darker_G-rated
-    # head, upper and lower not available
-    # thumbnail=
+    [skin4]
+    head=a1db9f11-d9a5-a592-df67-4b2bd3593379
+    upper=6709e245-a82c-a159-bc8f-d2e32da24064
+    lower=accf02a2-19a2-5edb-4bea-d349d253952d
+    thumbnail=77d663aa-2381-4f97-0e78-0354b4c8767f
+    # thumbnail=7ac8e7d3-f4be-b1de-1b0c-2ce5c31bd212 (alt with no green flash)
 
     # -------------------------------------------------
     # U4U Skins from Ruth2 v3 HUD
