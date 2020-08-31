@@ -42,7 +42,7 @@ A special version of Ruth2 v4 with smoother body shape. This is the normal Busin
 * Ruth2 v4 Eyelashes
 * Ruth2 v4 Toenails (3 options: for flat, medium and high feet)
 * Ruth2 v4 Fingernails (5 options: long, medium, oval, pointed, short)
-* Ruth2 v4 HUD
+* Ruth2 v4 HUD Business
 * Initial skin, shape, basic eyes, basic hair, etc.
 * Basic underwear
 
