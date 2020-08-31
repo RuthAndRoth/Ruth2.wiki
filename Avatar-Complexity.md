@@ -49,7 +49,7 @@ Ruth2v4 (Body+Hands+Head) DefDef100100 PhysLowest BoM Blend P
 ### Other Experiments
 
 * Use of a mesh cube (LOD: 12,12,12,12) versus a prim cube as root. Identical avatar complexity.
-* Use of a 0% root prim versus a 100% transparent root prim, lowers complexity a little (60 on Body+Hands+Head)
+* Use of a 0% root prim versus a 100% transparent root prim, lowers complexity a little (60 on Body+Hands+Head).
 * Uploading mesh with lower and lowest LO set to 0.. which actually gives a small number of triangles, does reduce the avatar complexity somewhat (1,962 versus 2,725 on Body+Hands+Head).
 
 ### Conclusions:
