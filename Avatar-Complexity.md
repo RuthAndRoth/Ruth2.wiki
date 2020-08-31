@@ -46,10 +46,17 @@ Ruth2v4 (Body+Head+Hands) DefDef100100 PhysNone BoM Blend P
 Ruth2v4 (Body+Hands+Head) DefDef100100 PhysLowest BoM Blend P
 **6,433**
 
+### Other Experiments
+
+* Use of a mesh cube (LOD: 12,12,12,12) versus a prim cube as root. Identical avatar complexity.
+* Use of a 0% root prim versus a 100% transparent root prim, lowers complexity a little (60 on Body+Hands+Head)
+* Uploading mesh with lower and lowest LO set to 0.. which actually gives a small number of triangles, does reduce the avatar complexity somewhat (1,962 versus 2,725 on Body+Hands+Head).
+
 ### Conclusions:
 
 * Physics none or Physics lowest makes little difference.
 * Physics none, PhysicsCube PhysicsTriPlane earlier established as basically the same complexity.
+* Using a prim cube as root versus a simple mesh cube makes no difference.
 * Linking to a 0.1m 4x4white 100% transparent root cube makes little difference.
 * Alpha Mask Mode with Cutoff 128 adds about 1,000
 * Alpha Blend Mode roughly triples the overall complexity over Alpha Mask with Cutoff 128.
