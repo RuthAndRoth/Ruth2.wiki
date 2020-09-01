@@ -50,12 +50,12 @@ A special version of Ruth2 v4 with smoother body shape. This is the normal Busin
 
 This is a box of useful extra elements and options.
 * !README-EXTRAS and !LICENSE
-* Ruth2 v4 Business (Body+Feet+Hands+Head)
-* Ruth2 v4 Business Headless (Body+Feet+Hands)
+* Ruth2 v4 Business (Body+Hands+Head)
+* Ruth2 v4 Business Headless (Body+Hands)
 * Ruth2 v4 Body (only)
 * Ruth2 v4 Hands
 * Ruth2 v4 Head
-* Ruth2 v4 Headless (Body+Feet+Hands)
+* Ruth2 v4 Headless (Body+Hands)
 * Ruth2 v4 Head+Vneck (section of body)
 * Ruth2 v4 Elf Ears
 * Basic underwear alternatives
