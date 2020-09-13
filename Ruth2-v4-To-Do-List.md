@@ -1,5 +1,11 @@
 For priorities maybe use ** or *** on a line. Avoid the initial * as that indicates a bullet in markdown style.
 
+## Ruth2 v4 Post-Release Fixes Suggestions
+
+* Small trim to butt where poke through occurs when wearing system skirt.
+
+## Ruth2 v4 Pre-release Work
+
 * Upgrade assets to Blender 2.8x. [Completed: Ada Radius July 2020]
 * Convert to BoM compatible (material assignments in Blender to create "Faces" inworld). [Completed: Ada Radius July 2020]
 * Trim the mesh just a little in the underarm areas (front and back) and a bit in the bottom. These are areas that poke through when wearing Maitreya shaped clothing...which would give us a clothing eco system right away. @Duck Girl has created a “slim” Ruth2 mesh based on RC#3 which tries to include these mesh adjustments. [Completed: Ada Radius July 2020]
@@ -10,9 +16,5 @@ For priorities maybe use ** or *** on a line. Avoid the initial * as that indica
 * Make a Bento head. [Completed: Ada Radius July 2020]
 * Make a version with Bento head connected to body, as well as separate head, hands, feet. [Completed: Ada Radius 2 August 2020]
 * The current Ruth2 v3 flat, medium and high feet may be included in Ruth2 v4 (under discussion). The current feet are not orientated "x-forward". Reorientate the three fixed feet feet. [Completed: Ada Radius July 2020]
-* Add combination HUD. [Completed: Serie Sumei: 23 August 2020]
-* Box art and distribution boxes. [Completed: Ai Austin 23 August 2020]
-
-**More Speculative Changes**
-
-* TBD
+* Add combination HUD. [Completed: Serie Sumei: 23 August 2020, updated 2 September 2020]
+* Box art and distribution boxes. [Completed: Ai Austin 23 August 2020, updated 2 September 2020]
