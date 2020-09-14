@@ -2,7 +2,8 @@ For priorities maybe use ** or *** on a line. Avoid the initial * as that indica
 
 ## Ruth2 v4 Post-Release Fixes Suggestions
 
-* Small trim to butt where poke through occurs when wearing system skirt.
+* Small trim to butt where poke through occurs when wearing system skirt [Ai Austin]
+* Suggestion for the Alpha Cut on the V4, The Pelvis Alpha cut goes about a quarter of the way down and cuts part of the leg off. In previous version pelvis was just the upper waist part and did not cut part of the legs out when enabled. The way it is now makes hiding body parts difficult for outfits. [Cybercat Bekkers]
 
 ## Ruth2 v4 Pre-release Work
 
