@@ -18,9 +18,9 @@ More information on the rigging process can be found on Ada Radius's blog:
 
 * <https://adaradius.com/2020/03/03/how-to-build-the-bento-armature-in-blender-2-8x-part-2/>
 
-* <https://adaradius.com/2020/01/30/blender-2-81-collada-exporting-for-opensim-second-life-rigged-models-part-3/>
-
 * <https://adaradius.com/2020/01/16/blender2-81-dae-export-part1/>
 
 * <https://adaradius.com/2020/01/18/blender-2-81-collada-exporting-for-opensim-second-life-rigged-models-part-2/>
+
+* <https://adaradius.com/2020/01/30/blender-2-81-collada-exporting-for-opensim-second-life-rigged-models-part-3/>
 
