@@ -6,6 +6,8 @@ Welcome to the Ruth2 wiki!
 
 [[Ruth2 v4 Parts List]]
 
+[[Blender and Rigging]]
+
 [[Toenails and Fingernails]]
 
 [[HUD Assembly and Scripting]]
