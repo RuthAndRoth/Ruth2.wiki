@@ -9,3 +9,18 @@ If anyone needs just the armature, there are two files at the RuthAndRoth GitHub
 * male_2016_08_05Rebuilt.blend is the same information, more or less, with bone head positions adjusted to what can be  deduced from the SLWiki downloads at their Bento resources page  for the default avatar with male morph.
 
 These two files have all of the mBones and VOLUME bones for the Bento armature, though not the attachment bones, and are fine for skinning and vertex weighting to a default sized avatar. If you need to rig to the volume (fitted) bones, you'll probably still need the Avastar exporter, because of the custom bone settings, unless you're good enough at python scripting to do it yourself. Ada has blogged about the volume bones and her analysis of the problem.
+
+More information on the rigging process can be found on Ada Radius's blog:
+
+* <https://adaradius.com/2020/05/04/roth2v2-blender-workflow/>
+
+* <https://adaradius.com/2020/03/01/how-to-build-the-bento-armature-in-blender-2-8x-part-1/>
+
+* <https://adaradius.com/2020/03/03/how-to-build-the-bento-armature-in-blender-2-8x-part-2/>
+
+* <https://adaradius.com/2020/01/30/blender-2-81-collada-exporting-for-opensim-second-life-rigged-models-part-3/>
+
+* <https://adaradius.com/2020/01/16/blender2-81-dae-export-part1/>
+
+* <https://adaradius.com/2020/01/18/blender-2-81-collada-exporting-for-opensim-second-life-rigged-models-part-2/>
+
