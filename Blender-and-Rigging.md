@@ -12,6 +12,16 @@ If anyone needs just the armature, there are two files at the RuthAndRoth GitHub
 
 These two files have all of the mBones and VOLUME bones for the Bento armature, though not the attachment bones, and are fine for skinning and vertex weighting to a default sized avatar. If you need to rig to the volume (fitted) bones, you'll probably still need the Avastar exporter, because of the custom bone settings, unless you're good enough at python scripting to do it yourself. Ada has blogged about the volume bones and her analysis of the problem.
 
+### More Help from Ada Radius
+
+Vertex weights are stored in vertex groups and are essentially a property of each vertex, up to 4 weights per vert allowed in SL or OS. You can see the weights in the properties tab under Object Data Properties (triangle icon). It's context sensitive, you only see all the options in Edit or Weight Painting, Vertex Selection mode, at least in Blender 2.9. Or select one vert, go to the n panel under item, and you'll see what bones that particular vert is weighted to. 
+
+After you add an Avastar armature and you have skinned the Ruth or Roth body to the new armature (Preserve Weights), you can also skin your clothing mesh to the same armature, and copy weights from the Ruth or Roth bits to your clothing mesh. Depending on the clothing, you will still probably need to adjust the vertex weights by weight painting, because the clothing is further from the bones than the bodies, and cloth doesn't drape the same way as skin.
+
+Avastar 2.8.xx is buggy and the export settings are not obvious. Under the Advanced tab, make sure you uncheck "Enforce Parent Hierarchy" - that has a throttle on bone count with a silent fail. Ada has used Avastar beta v 24 for male avatars and v35 for female avatars.
+
+### Ada Radius Blog
+
 More information on the rigging process can be found on Ada Radius's blog:
 
 * <https://adaradius.com/2020/05/04/roth2v2-blender-workflow/>
