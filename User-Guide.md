@@ -82,7 +82,8 @@ and before attaching a root prim or any texturing and addition of scripts.
 * !README-MESH-UPLOADS and !LICENSE
 * Collada (.dae) Mesh for all Ruth2 v4 elements as originally uploaded
 
-R2 Skins - Female
+### R2 Skins - Female
+
 Textures for skins used in the Ruth2 v4 HUD and alternatives from
 https://github.com/RuthAndRoth/Skins
 * Skin Textures
