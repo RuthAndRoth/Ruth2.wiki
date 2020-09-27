@@ -2,7 +2,7 @@
 
      * Collada (.dae) files from Ruth2/Mesh (currently from <https://github.com/RuthAndRoth/Ruth2/> Contrib/Ada Radius)
      * [[Ruth2 v4 Parts List]]
-     * HUD Assembly resources from _TBD_
+     * [HUD Assembly instructions](https://github.com/RuthAndRoth/Ruth2/wiki/Ruth2-V4-HUD-Assembly-Instructions)
      * Textures to be used for skins, eyes, eyelashes, HUD skin (or the equivalent UUIDs if already available)
      * Skin textures in <https://github.com/RuthAndRoth/Skins> from Eloh Eliot and Linda Kellie.
      * Eyelashes textures in <https://github.com/RuthAndRoth/Skins> Outworldz.
