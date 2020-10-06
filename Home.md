@@ -4,13 +4,13 @@ Welcome to the Ruth2 wiki!
 
 [[Ruth2 v4 Assembly Instructions]]
 
+[[Ruth2 v4 HUD Assembly Instructions]]
+
 [[Ruth2 v4 Parts List]]
 
 [[Blender and Rigging]]
 
 [[Toenails and Fingernails]]
-
-[[HUD Assembly and Scripting]]
 
 [[Appearance Sliders]]
 
