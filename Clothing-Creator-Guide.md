@@ -10,5 +10,5 @@ An armature may be obtained by using a compatible version of Avastar (probably b
 
 1. Blender (version 2.83 or later) - [http://blender.org](http://blender.org)
 2. Ruth2 v4 Mesh File - Ruth2v4Dev.blend from [Ruth2 Repository > Mesh/Ruth2_v4](https://github.com/RuthAndRoth/Ruth2/tree/master/Mesh/Ruth2_v4)
-3. Avatar Armature - Avaatar Rig (license required) or Ada Radius Custom Rig (see [Reference Repository > Ada Radius/Armatures](https://github.com/RuthAndRoth/Reference/tree/master/Ada%20Radius)) - _check which one exactly?_
-4. Content Creator Guidance - see [Ada Radius - Instructions for using the non-Avastar rig]((https://github.com/RuthAndRoth/Reference/blob/master/Ada%20Radius/Export_ImportRiggedMeshBlender.md)
+3. Avatar Armature - Avastar Rig (license required) or Ada Radius Custom Rig (see [Reference Repository > Ada Radius/Armatures](https://github.com/RuthAndRoth/Reference/tree/master/Ada%20Radius)) - _check which one exactly?_
+4. Content Creator Guidance - see [Ada Radius - Instructions for using the non-Avastar rig](https://github.com/RuthAndRoth/Reference/blob/master/Ada%20Radius/Export_ImportRiggedMeshBlender.md)
