@@ -1,14 +1,12 @@
-_These notes are intended to help clothing and attachment creators for Ruth2 v4. They are very basic at the moment and need to be checked._
+_These notes are intended to help clothing and attachment creators for Ruth2 v4. 
 
-The Ruth2 v4 mesh includes all parts and options in one file. The relevant part or parts can be selected to allow for Collada (.dae) export in a form suitable for mesh upload to OpenSim or Second Life. An avatar "armature" needs to be associated with the mesh to allow for rigging and skinning (see [Blender and Rigging]). Armatures are constantly being updated or changing and can vary as tools are updated, so a specific one is not included with the main Ruth2 v4 avatar mesh file.
+The Ruth2/Mesh/Ruth2_v4 folder contains a Blender file, dae files, UV maps and HUD components. Objects in Ruth2v4Dev.blend can be appended to your current Blender file, edited and skinned to an armature, exported to dae (collada) format, and imported into SL/OpenSim compatible worlds.  The dae (collada) files can be imported to most 3D modeling and texturing software: Blender, Maya, 3dsMax, Marvelous Designer, PhotoShop, Substance Painter, etc. You may need to import the dae files to your 3D modeling software and export them to another format, such as obj or fbx to get them to work better in some aps. 
 
-Ruth2v4Dev.blend objects were built in [Blender](http://blender.org) 2.83. Armatures and custom properties have been removed. The objects in the file are UV mapped to the legacy 2005 Second Life UV map island edges and vertex weighted to be compatible with the Second Life/OpenSim 2016 "Bento" armature. I.e. the head, upper body and lower body textures are compatible with standard Second Life/OpenSim avatar.
+Ruth2v4Dev.blend objects were built in [Blender](http://blender.org) 2.83, and as of this writing, are compatible with current Blender versions. They are not backwards compatible to earlier Blender versions. They are UV mapped to the legacy 2005 Second Life UV map island edges and vertex weighted to be compatible with the current Second Life and OpenSim inworld "Bento"  "Fitted" armature (last revised by Linden Lab in 2016). 
 
-An armature may be obtained by using a compatible version of [Avastar](https://blog.machinimatrix.org/avastar/) (probably beta version 2.81.35 or later) or using the custom armature provide, after much experimentation and information gathering, by Ada Radius.
+Generic armatures are available in our Reference repo/Ada Radius folder, where there are instructions for using them to export rigged mesh files to a SL/OS compatible format. Or you can try the Avastar plugin or free armatures available at the Machinimatrix website and possibly at a few SLWiki pages. 
 
-**Things you need**
+We try to keep these files and this information up-to-date. If you find problems, please let us know at our RuthAndRoth Discord channels: https://discord.com/channels/619919380154810380/619919380691550240
 
-1. Blender (version 2.83 or later) - [http://blender.org](http://blender.org)
-2. Ruth2 v4 Mesh File - Ruth2v4Dev.blend from [Ruth2 Repository > Mesh/Ruth2_v4](https://github.com/RuthAndRoth/Ruth2/tree/master/Mesh/Ruth2_v4)
-3. Avatar Armature - [Avastar Rig](https://blog.machinimatrix.org/avastar/) (license required) or Ada Radius Custom Rig (see [Reference Repository > Ada Radius/Armatures](https://github.com/RuthAndRoth/Reference/tree/master/Ada%20Radius)) - _check which one exactly?_
-4. ColothingCreator Guidance - see [Ada Radius - Instructions for using the non-Avastar rig](https://github.com/RuthAndRoth/Reference/blob/master/Ada%20Radius/Export_ImportRiggedMeshBlender.md)
+last updated 2020-10-31 Ai Austin, Ada Radius
+
