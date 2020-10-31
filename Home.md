@@ -16,6 +16,8 @@ Welcome to the Ruth2 wiki!
 
 [[Avatar Complexity]]
 
+[[Clothing Creator Guide]]
+
 [[Ruth2 v4 To Do List]]
 
 [[UUIDs]]
