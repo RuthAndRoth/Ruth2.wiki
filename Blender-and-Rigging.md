@@ -4,7 +4,7 @@ Only the final cleaned up objects are contained in Ruth2v4Dev.blend, plus the te
 
 Ruth2 > Contrib/Ada Radius/Ruth2v4Sources.blend shows where Ada got the models to create Ruth2 v4. That's for people who want to know what she did. It is available to provide continuity for anyone who wants to do a Ruth2 v5.
 
-If anyone needs just the armature, there are two files at the RuthAndRoth GitHub: Reference > Armatures. 
+If anyone needs just the armature, there are two files at the GitHub RuthAndRoth repository: Reference > Ada Radius. 
 
 * avatar_skeleton.xml(FemaleArmature).blend is the armature Ada Radius built from avatar_skeleton.xml - that's the file in the viewer Character folder that defines the default armature, before any morphs or bone editing.
 
