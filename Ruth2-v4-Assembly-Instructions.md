@@ -12,11 +12,11 @@
      * For Second Life use Firestorm 6.3.9 (or later) for Second Life only which includes the Havok physics libraries to get reliable mesh upload. Firestorm 6.3.9 includes an updated mesh uploader by Beq Janus.
      * For OpenSimulator use Firestorm 6.3.9 (or later) for OpenSimulator. Firestorm 6.3.9 includes an updated mesh uploader by Beq Janus.
      * Make sure the object name of the uploaded mesh name is appropriate. It usually is set by default in the mesh uploader to the name for the part that is used in Blender. But, for example, the two eyes when uploaded may be named for one eye. Rename such an uploaded object appropriately.
-     * On the Physics tab, select "Lowest" for Physics. Experiments using a TriPlane or Cube .dae mesh model for Physics indicate this does not reduce avatar complexity.
-     * Upload Options/Rigging: Scale 1.0, Do not include textures. Include skin weight, do not include joint positions (or the sub-option to lock scale if joint position defined), leave Z offset at zero.
      * Lower complexity meshes without compromising visual appearance can be obtained by using custom LOD settings. But the highest and medium settings are always set at the default to get the full resolution mesh at those LODs.
      * LODs for parts: Body elements with Torso and Legs: Default Default 100 100 (enables two legs to show); Eyeballs: Default Default 50 10; Eyelashes: Default Default Default Default; All Nails: Default Default 20 20; All other parts: Default Default 50 50.
      * Do NOT use Generate Normals, Analyze or any of the other mesh uploader tools.
+     * Physics tab, select "Lowest" for Physics. Experiments using a TriPlane or Cube .dae mesh model for Physics indicate this does not reduce avatar complexity.
+     * Upload Options/Rigging tab: Scale 1.0, Do not include textures. Include skin weight, do not include joint positions (or the sub-option to lock scale if joint position defined), leave Z offset at zero.
      * Hit "Calculate Weights and Fee" and when that finishes "Upload".
 
 3. After upload immediately use the object description to set each mesh part's upload date using the format yyyy-mm-dd (e.g. 2020-08-03 for 3rd August 2020) to be non-ambiguous internationally.
