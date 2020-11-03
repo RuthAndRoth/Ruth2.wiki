@@ -8,9 +8,9 @@ If anyone needs just the armature, there are three files at the GitHub RuthAndRo
 
 * avatar_skeleton.xml_armature.blend is the armature Ada Radius built from avatar_skeleton.xml - that's the file in the viewer Character folder that defines the default armature, before any morphs or bone editing.
 
-* avatar_skeleton.xml_fittedbones_armature.blend is a customised version of the above armature with the addition of bone custom properties for the "fitted" or volume bones, values also taken from avatar_skeleton.xml, with python language from Blender dev blog. Use for mesh body or clothing attachments rigged to the "fitted" bones
+* avatar_skeleton_with_custombonesettings.blend is a customised version of the above armature with the addition of bone custom properties for the "fitted" or volume bones, values also taken from avatar_skeleton.xml, with python language from Blender dev blog. Use for mesh body or clothing attachments rigged to the "fitted" bones
 
-* male_2016_08_05_rebuilt.blend is the same information, more or less, with bone head positions adjusted to what can be  deduced from the SLWiki downloads at their Bento resources page  for the default avatar with male morph.
+* male_2016_08_05.daeRebuilt.blend is the same information, more or less, with bone head positions adjusted to what can be  deduced from the SLWiki downloads at their Bento resources page  for the default avatar with male morph.
 
 These two files have all of the mBones and VOLUME bones for the Bento armature, though not the attachment bones, and are fine for skinning and vertex weighting to a default sized avatar. If you need to rig to the volume (fitted) bones, you'll probably still need the Avastar exporter, because of the custom bone settings, unless you're good enough at python scripting to do it yourself. Ada has blogged about the volume bones and her analysis of the problem.
 
