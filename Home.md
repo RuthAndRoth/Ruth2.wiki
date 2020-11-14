@@ -18,7 +18,7 @@ Welcome to the Ruth2 wiki!
 
 [[Clothing Creator Guide]]
 
-[[UV maps and Textures]]
+[[UV Maps and Textures]]
 
 [[Ruth2 v4 To Do List]]
 
