@@ -18,6 +18,8 @@ Welcome to the Ruth2 wiki!
 
 [[Clothing Creator Guide]]
 
+[[UV maps and Textures]]
+
 [[Ruth2 v4 To Do List]]
 
 [[UUIDs]]
