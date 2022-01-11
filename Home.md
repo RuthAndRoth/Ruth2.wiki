@@ -10,6 +10,8 @@ Welcome to the Ruth2 wiki!
 
 [[Blender and Rigging]]
 
+[[Bento Buddy]]
+
 [[Toenails and Fingernails]]
 
 [[Appearance Sliders]]
