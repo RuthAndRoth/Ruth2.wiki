@@ -1,6 +1,6 @@
 1. Gather the resources needed
 
-    * Collada (.dae) files from Roth2/Mesh/HUD
+    * Collada (.dae) files from Ruth2/Mesh/Ruth2_v4/HUD
     * Textures from Ruth2/Textures/HUD
 
 2. Upload each mesh with the following settings in the mesh uploader:
