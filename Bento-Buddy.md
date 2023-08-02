@@ -6,7 +6,7 @@ Obtain Bento Buddy in Second Life.
 
 * [Inworld location for Bento Buddy](https://maps.secondlife.com/secondlife/Ohno/168/246/108)
 
-There is a free/open source add-on for Blender called Onigiri that is very similar to the newly open sourced Bento Buddy can be found in GitHub here:
+Bento Buddy requires an active licence for its "Expression Service" to create the files needed for upload to Second Life or OpenSim. There is a free/open source add-on for Blender called Onigiri that is based on an open source version of Bento Buddy that was prior to the need for the Expression Service. This can be found in GitHub here:
 
 * [GitHub project for Onigiri](https://github.com/nessaki/Onigiri/)
 
