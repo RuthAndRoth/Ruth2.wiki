@@ -16,7 +16,7 @@ After you add an armature and you have skinned the Ruth or Roth body to the new 
 
 ### Ada Radius Blog
 
-More information on the rigging process can be found on Ada Radius's blog:
+More information on the rigging process can be found on Ada Radius's blog. The blog site is not active as at October 2023. Pages may be available via <https://web.archive.org/>:
 
 * <https://adaradius.com/2020/05/04/roth2v2-blender-workflow/>
 
