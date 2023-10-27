@@ -4,9 +4,9 @@ Only the final cleaned up objects are contained in Ruth2v4Dev.blend, plus the te
 
 Ruth2 > Contrib/Ada Radius/Ruth2v4Sources.blend shows where Ada got the models to create Ruth2 v4. That's for people who want to know what she did. It is available to provide continuity for anyone who wants to do a Ruth2 v5.
 
-If anyone needs just the armature, there is a sample one in the GitHub RuthAndRoth repository: [Reference > Ada Radius](https://github.com/RuthAndRoth/Reference/tree/master/Ada%20Radius). 
+If anyone needs just the armature, there is a sample one in the GitHub RuthAndRoth repository:
 
-* OSSLArmatureforFittedMesh.blend
+*  [Reference > Ada Radius](https://github.com/RuthAndRoth/Reference/tree/master/Ada%20Radius). OSSLArmatureforFittedMesh.blend
 
 ### More Help from Ada Radius
 
