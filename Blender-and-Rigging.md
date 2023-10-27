@@ -6,7 +6,7 @@ Ruth2 > Contrib/Ada Radius/Ruth2v4Sources.blend shows where Ada got the models t
 
 If anyone needs just the armature, there is a sample one in the GitHub RuthAndRoth repository: [Reference > Ada Radius](https://github.com/RuthAndRoth/Reference/tree/master/Ada%20Radius). 
 
-* OSSLArmatureforFittedMesh.blend - See [Ada Radius Blog - New Armature - 19-Feb-2022](https://adaradius.com/2022/02/19/new-armature/) for more details.
+* OSSLArmatureforFittedMesh.blend
 
 ### More Help from Ada Radius
 
@@ -29,4 +29,6 @@ More information on the rigging process can be found on Ada Radius's blog. The b
 * <https://adaradius.com/2020/01/18/blender-2-81-collada-exporting-for-opensim-second-life-rigged-models-part-2/>
 
 * <https://adaradius.com/2020/01/30/blender-2-81-collada-exporting-for-opensim-second-life-rigged-models-part-3/>
+
+* OSSLArmatureforFittedMesh.blend - See [Ada Radius Blog - New Armature - 19-Feb-2022](https://adaradius.com/2022/02/19/new-armature/) for more details.
 
